@@ -15,7 +15,7 @@ Kas įskaičiuojama (kaip ACBattendance – tik „reguliarioji“ dalis):
   BCL, FIBA Europe Cup – fiba.basketball / championsleague.basketball rungtynių sąrašai
                          (lankomumas „spectators“, talpa „venueCapacity“)
 
-Klubų pavadinimai suvedami į pavadinimus iš Google Sheets lapų „Budgets 26/27“, „Budgets 25/26“,
+Klubų pavadinimai suvedami į pavadinimus iš Google Sheets lapų „Budgets current season“ ir
 „Historical Budgets“ (failas Basketball). Rankinės išimtys – data/aliases.csv. Nesuvesti – data/unresolved.json.
 Talpa: turnyro oficiali; jei jos nėra – lapas „Arenas“ (pagal arenos pavadinimą ar „Also known as“).
 
@@ -164,13 +164,16 @@ def sheet_csv(name, headers=0):
 
 
 def budget_clubs():
-    """[(season 'yy/yy', club, nation)] iš Budgets 26/27, 25/26 ir Historical Budgets."""
+    """[(season 'yy/yy', club, nation)] iš „Budgets current season“ (einamasis sezonas) ir „Historical Budgets“ (visi praėję sezonai)."""
     out = []
-    for sheet, default in (("Budgets 26/27", "26/27"), ("Budgets 25/26", "25/26"), ("Historical Budgets", None)):
+    for sheet, default in (("Budgets current season", "current"), ("Historical Budgets", None)):
         try:
             rows = sheet_csv(sheet)
         except Exception as e:
             print(f"! nepavyko nuskaityti {sheet}: {e}", file=sys.stderr); continue
+        if default == "current":   # einamojo sezono lapo langelis „Season 26/27“
+            ms = next((m for r in rows[:5] for x in r for m in [re.match(r"^Season\s+(\d\d)\s*/\s*(\d\d)$", x.strip(), re.I)] if m), None)
+            default = f"{ms.group(1)}/{ms.group(2)}" if ms else "26/27"
         ci = ni = -1; title = ""; season = default
         for i, r in enumerate(rows):
             h = [x.strip() for x in r]
