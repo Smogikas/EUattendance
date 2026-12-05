@@ -1,7 +1,7 @@
 ,Euroleague 26/27
 ,Nation,Club,Average attendance,Available arena capacity,Filling rate,Games,Highest attendance,Lowest attendance
 ,Greece,Panathinaikos B.C.,17041,19009,90%,8,19073,14633
-,Lithuania,Žalgiris Kaunas,14960,15415,97%,6,15267,14618
+,Lithuania,Žalgiris Kaunas,14922,15415,97%,7,15267,14618
 ,Serbia,KK Crvena zvezda,14629,21000,70%,7,16420,11765
 ,Serbia,KK Partizan,14495,19143,76%,7,20073,7032
 ,Spain,Valencia Basket,12400,15600,79%,8,14310,10361
@@ -11,8 +11,8 @@
 ,France,ASVEL Basket,7558,11652,65%,8,8712,5282
 ,France,Paris Basketball,6797,9093,75%,7,11774,3746
 ,Italy,Olimpia Milano,6531,12700,51%,8,7203,5891
-,Greece,Olympiacos B.C.,6462,9025,72%,7,8238,5129
-,Turkey,Besiktas J.K.,6143,10000,61%,7,8500,3323
+,Greece,Olympiacos B.C.,6376,9025,71%,8,8238,5129
+,Turkey,Besiktas J.K.,6282,10000,63%,8,8500,3323
 ,Spain,Saski Baskonia,5892,15504,38%,8,8136,2186
 ,Turkey,Anadolu Efes S.K.,5656,10000,57%,8,9923,3603
 ,United Arab Emirates,Dubai Basketball,5613,15000,37%,7,7313,2700
@@ -88,7 +88,7 @@
 ,Croatia,KK Cibona,1857,5400,34%,3,2201,1300
 ,Portugal,FC Porto,1727,3875,45%,1,1727,1727
 ,Serbia,KK Spartak Subotica,1724,3500,49%,3,1890,1594
-,Czech Republic,Era Nymburk,1452,10300,14%,2,1793,1112
+,Czech Republic,Slavia Praha NBK,1452,10300,14%,2,1793,1112
 ,Greece,AEK B.C.,1157,9025,13%,3,1329,1006
 ,Greece,Peristeri B.C.,1141,4000,29%,2,1276,1006
 ,Lithuania,Utena Juventus,1012,9000,11%,3,1204,893
