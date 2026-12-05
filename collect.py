@@ -317,9 +317,38 @@ def toks(s):
     return [t for t in re.split(r"[^a-z0-9]+", s) if t and t not in STOP and len(t) > 1]
 
 
+def clubs_aliases(budget_names):
+    """{nkey(pavadinimas): klubo pavadinimas} iš lapo „Clubs“ (stulpeliai „Club“ ir „Also known as“).
+    Kai klubas yra biudžetų lapuose kitu savo pavadinimu – grąžinamas tas pavadinimas.
+    Pavadinimai, priskirti keliems klubams, praleidžiami."""
+    try:
+        rows = sheet_csv("Clubs")
+    except Exception as e:
+        print(f"! nepavyko nuskaityti Clubs: {e}", file=sys.stderr); return {}
+    hi = next((i for i, r in enumerate(rows[:5]) if r and r[0].strip() == "Club"), None)
+    if hi is None: return {}
+    h = [x.strip().lower() for x in rows[hi]]
+    ai = next((k for k, x in enumerate(h) if x.startswith("also known as")), None)
+    bud = {nkey(n): n for n in budget_names}
+    out, bad = {}, set()
+    for r in rows[hi + 1:]:
+        club = (r[0] if r else "").strip()
+        if not club: continue
+        names = [club] + ([a.strip() for a in r[ai].split(";") if a.strip()] if ai is not None and ai < len(r) else [])
+        target = next((bud[nkey(n)] for n in names if nkey(n) in bud), club)
+        for n in names:
+            k = nkey(n)
+            if not k: continue
+            if k in out and out[k] != target: bad.add(k)
+            else: out[k] = target
+    for k in bad: out.pop(k, None)
+    return out
+
+
 class Matcher:
-    def __init__(self, clubs, aliases):
+    def __init__(self, clubs, aliases, club_alias=None):
         self.clubs = clubs                      # [(season, club, nation)]
+        self.club_alias = club_alias or {}      # iš lapo „Clubs“: nkey -> klubo pavadinimas
         self.names = sorted({c for _, c, _ in clubs})
         self.by_season = {}
         self.nation = {}
@@ -346,6 +375,10 @@ class Matcher:
         for n in names:
             if n and nkey(n) in self.alias:
                 res = self.alias[nkey(n)]; break
+        if res is None:                         # tikslus sutapimas su „Clubs“ lapo pavadinimu ar „Also known as“
+            for n in names:
+                if n and nkey(n) in self.club_alias:
+                    res = self.club_alias[nkey(n)]; break
         if res is None:
             exact = {nkey(c): c for c in self.names}
             for n in names:
@@ -584,7 +617,9 @@ def main():
             if r.get("source") and r.get("sheet"): aliases[r["source"].strip()] = r["sheet"].strip()
     clubs = budget_clubs()
     print(f"Klubų iš lapų: {len(clubs)}")
-    M = Matcher(clubs, aliases)
+    CA = clubs_aliases({c for _, c, _ in clubs})
+    print(f"Pavadinimų iš lapo Clubs: {len(CA)}")
+    M = Matcher(clubs, aliases, CA)
     AM = arena_matcher()
     print(f"Arenų lape: {len(AM.A)}")
     if args.out != "data":                      # pagalbinis sąrašas tikrinimui
