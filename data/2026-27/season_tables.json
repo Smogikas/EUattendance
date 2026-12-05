@@ -989,7 +989,7 @@
    },
    {
     "nation": "Turkey",
-    "club": "Denizli Basket (Merkezefendi)",
+    "club": "Denizli Basket",
     "average_attendance": 2058,
     "weighted_capacity": 5000,
     "filling_rate": 0.4115,
@@ -1077,7 +1077,7 @@
    },
    {
     "nation": "Kosovo",
-    "club": "BC Trepca",
+    "club": "KB Trepca",
     "average_attendance": 1333,
     "weighted_capacity": 2300,
     "filling_rate": 0.5797,
@@ -1088,7 +1088,7 @@
    },
    {
     "nation": "Kosovo",
-    "club": "Basketball Club Bashkimi",
+    "club": "KB Bashkimi",
     "average_attendance": 1333,
     "weighted_capacity": 3000,
     "filling_rate": 0.4444,
@@ -1165,7 +1165,7 @@
    },
    {
     "nation": "Turkey",
-    "club": "Korfez Basket (Manisa)",
+    "club": "Korfez Basket",
     "average_attendance": 936,
     "weighted_capacity": 5000,
     "filling_rate": 0.1872,
@@ -1198,7 +1198,7 @@
    },
    {
     "nation": "Bulgaria",
-    "club": "\"Basketball Club Lokomotiv Plovdiv\" Association",
+    "club": "BC Lokomotiv Plovdiv",
     "average_attendance": 912,
     "weighted_capacity": 1600,
     "filling_rate": 0.5703,
@@ -1319,7 +1319,7 @@
    },
    {
     "nation": "Romania",
-    "club": "Sport Club Municipal Craiova",
+    "club": "SCM Universitatea Craiova",
     "average_attendance": 482,
     "weighted_capacity": 4215,
     "filling_rate": 0.1144,
@@ -1352,7 +1352,7 @@
    },
    {
     "nation": "Cyprus",
-    "club": "Petrolina AEK Larnaca Basketball Club",
+    "club": "AEK Larnaca B.C.",
     "average_attendance": 417,
     "weighted_capacity": 2000,
     "filling_rate": 0.2083,
@@ -1374,7 +1374,7 @@
    },
    {
     "nation": "Azerbaijan",
-    "club": "Neftchi Sports Club Public Union",
+    "club": "Neftchi SC",
     "average_attendance": 340,
     "weighted_capacity": 4750,
     "filling_rate": 0.0716,
@@ -1407,7 +1407,7 @@
    },
    {
     "nation": "United Kingdom",
-    "club": "Manchester Basketball Club",
+    "club": "Manchester Basketball",
     "average_attendance": 237,
     "weighted_capacity": 2000,
     "filling_rate": 0.1185,
@@ -1429,7 +1429,7 @@
    },
    {
     "nation": "Cyprus",
-    "club": "Keravnos BC",
+    "club": "Keravnos B.C.",
     "average_attendance": 200,
     "weighted_capacity": 2000,
     "filling_rate": 0.1,
