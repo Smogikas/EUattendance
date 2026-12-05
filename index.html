@@ -375,8 +375,24 @@
   document.getElementById("q").addEventListener("input", function (e) { st.q = e.target.value; render(); });
 
   render();
+  // logotipai iš krepsiniofinansai; kaip pagrindiniame puslapyje – perkeliami tarp to paties klubo pavadinimų (lapas „Clubs“: Club + Also known as)
+  var CLUBS_CSV = fetch("https://docs.google.com/spreadsheets/d/" + SHEET_ID + "/gviz/tq?tqx=out:csv&headers=0&sheet=Clubs")
+    .then(function (r) { return r.ok ? r.text() : ""; }).catch(function () { return ""; });
   getJSON("https://andriuspanama.github.io/krepsiniofinansai/logos.json").then(function (j) {
     Object.keys(j).forEach(function (k) { LOGOS[norm(k)] = j[k]; }); render();
+    return CLUBS_CSV.then(function (t) {
+      var rows = csv(t), hi = -1, ai = -1;
+      for (var i = 0; i < Math.min(rows.length, 5); i++) if (rows[i] && String(rows[i][0]).trim() === "Club") { hi = i; break; }
+      if (hi < 0) return;
+      rows[hi].forEach(function (h, k) { if (/^also known as/i.test(String(h).trim())) ai = k; });
+      var added = 0;
+      rows.slice(hi + 1).forEach(function (r) {
+        var ks = [r[0]].concat(ai >= 0 && r[ai] ? String(r[ai]).split(";") : []).map(function (x) { return norm(String(x).trim()); }).filter(Boolean);
+        var u = ks.map(function (k) { return LOGOS[k]; }).filter(Boolean)[0];
+        if (u) ks.forEach(function (k) { if (!LOGOS[k]) { LOGOS[k] = u; added++; } });
+      });
+      if (added) render();
+    });
   }).catch(function () {});
 })();
 </script>
