@@ -370,11 +370,11 @@
    {
     "nation": "Lithuania",
     "club": "BC Šiauliai",
-    "average_attendance": 2575,
+    "average_attendance": 2527,
     "weighted_capacity": 5500,
-    "filling_rate": 0.4681,
-    "games_with_attendance": 4,
-    "home_games": 4,
+    "filling_rate": 0.4595,
+    "games_with_attendance": 5,
+    "home_games": 5,
     "highest": 3382,
     "lowest": 2041
    },
@@ -447,11 +447,11 @@
    {
     "nation": "Turkey",
     "club": "Bahcesehir Koleji",
-    "average_attendance": 1967,
+    "average_attendance": 1997,
     "weighted_capacity": 16500,
-    "filling_rate": 0.1192,
-    "games_with_attendance": 4,
-    "home_games": 4,
+    "filling_rate": 0.121,
+    "games_with_attendance": 5,
+    "home_games": 5,
     "highest": 3127,
     "lowest": 1003
    },
@@ -871,7 +871,7 @@
     "weighted_capacity": 10300,
     "filling_rate": 0.141,
     "games_with_attendance": 2,
-    "home_games": 2,
+    "home_games": 3,
     "highest": 1793,
     "lowest": 1112
    },
@@ -1274,17 +1274,6 @@
     "lowest": 450
    },
    {
-    "nation": "Romania",
-    "club": "CS Dinamo Bucharest",
-    "average_attendance": 567,
-    "weighted_capacity": 2538,
-    "filling_rate": 0.2233,
-    "games_with_attendance": 3,
-    "home_games": 3,
-    "highest": 1200,
-    "lowest": 200
-   },
-   {
     "nation": "Greece",
     "club": "Promitheas Patras B.C.",
     "average_attendance": 513,
@@ -1327,6 +1316,17 @@
     "home_games": 4,
     "highest": 800,
     "lowest": 312
+   },
+   {
+    "nation": "Romania",
+    "club": "CS Dinamo Bucharest",
+    "average_attendance": 480,
+    "weighted_capacity": 2538,
+    "filling_rate": 0.1891,
+    "games_with_attendance": 4,
+    "home_games": 4,
+    "highest": 1200,
+    "lowest": 200
    },
    {
     "nation": "Azerbaijan",
