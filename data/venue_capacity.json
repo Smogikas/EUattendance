@@ -210,7 +210,7 @@
 "match": "exact"
 },
 "Dom Sportu Arena": {
-"capacity": 1215,
+"capacity": 1588,
 "src": "arenas",
 "arena": "Hala SDS 2.0",
 "match": "exact"
@@ -570,7 +570,7 @@
 "match": "exact"
 },
 "SWT-Arena": {
-"capacity": 5400,
+"capacity": 5495,
 "src": "arenas",
 "arena": "SWT-Arena",
 "match": "exact"
