@@ -26,18 +26,18 @@
 ,Eurocup 26/27
 ,Nation,Club,Average attendance,Available arena capacity,Filling rate,Games,Highest attendance,Lowest attendance
 ,Turkey,Turk Telekom B.K.,6885,10400,66%,4,7647,6313
-,Greece,PAOK BC,6424,8142,79%,2,7252,5595
 ,Spain,CB San Pablo Burgos,6406,9604,67%,4,6896,6007
 ,Greece,Aris B.C.,5946,6200,96%,5,6004,5832
 ,Romania,U-BT Cluj - Napoca,5794,10000,58%,4,6147,5238
+,Greece,PAOK BC,5766,8142,71%,3,7252,4450
 ,Latvia,Rigas Zelli,4650,11200,42%,3,5388,3893
-,France,Le Mans Sarthe Basket,3711,6023,62%,4,3972,3484
+,France,Le Mans Sarthe Basket,3724,6023,62%,5,3972,3484
 ,Germany,Rostock Seawolves,3467,5000,69%,4,4620,2753
 ,Spain,Basquet Manresa,3450,5000,69%,4,4212,2730
 ,France,JL Bourg Basket,3341,3548,94%,3,3480,3200
 ,Germany,Ratiopharm Ulm,3166,6000,53%,3,5110,2160
+,Spain,CB Canarias Tenerife,3037,5100,60%,5,3374,2769
 ,Germany,Niners Chemnitz,3017,5000,60%,5,3817,2482
-,Spain,CB Canarias Tenerife,2970,5100,58%,4,3374,2769
 ,Lithuania,BC Šiauliai,2527,5500,46%,5,3382,2041
 ,Italy,Aquila Trento,2473,4360,57%,5,2823,2113
 ,Poland,Slask Wroclaw,2373,3000,79%,4,3000,1618
@@ -48,7 +48,7 @@
 ,Turkey,Bahcesehir Koleji,1997,16500,12%,5,3127,1003
 ,Montenegro,KK Buducnost,1940,6000,32%,4,3200,1230
 ,Italy,Derthona Basket,1776,5000,36%,5,1911,1521
-,Lithuania,Neptūnas Klaipėda,1623,6200,26%,4,1757,1530
+,Lithuania,Neptūnas Klaipėda,1645,6200,27%,5,1757,1530
 ,Italy,Maxima Roma,1618,6067,27%,3,2178,1208
 ,Turkey,Tofas Bursa,1535,7500,20%,3,2168,1102
 ,Germany,Frankfurt Skyliners,1481,5002,30%,5,1666,1145
@@ -79,20 +79,20 @@
 ,Hungary,Falco Szombathely,3030,3070,99%,2,3050,3010
 ,Turkey,Trabzonspor B.K.,2613,7500,35%,2,2926,2300
 ,Italy,Pallacanestro Varese,2481,5677,44%,1,2481,2481
-,Germany,Rasta Vechta,2218,3140,71%,1,2218,2218
 ,Belgium,Antwerp Giants,2168,5218,42%,2,2233,2104
 ,Turkey,Galatasaray S.K.,2035,16500,12%,2,2847,1223
+,Germany,Rasta Vechta,2023,3140,64%,2,2218,1828
 ,Italy,Pallacanestro Reggiana,2006,4530,44%,2,2197,1816
 ,France,Nanterre 92,1942,3000,65%,1,1942,1942
 ,Finland,Salon Vilpas,1919,2770,69%,1,1919,1919
 ,Croatia,KK Cibona,1857,5400,34%,3,2201,1300
 ,Portugal,FC Porto,1727,3875,45%,1,1727,1727
 ,Serbia,KK Spartak Subotica,1724,3500,49%,3,1890,1594
-,Czech Republic,Slavia Praha NBK,1452,10300,14%,2,1793,1112
+,Czech Republic,Slavia Praha NBK,1306,10300,13%,3,1793,1012
+,Greece,Peristeri B.C.,1207,4000,30%,3,1339,1006
 ,Greece,AEK B.C.,1157,9025,13%,3,1329,1006
-,Greece,Peristeri B.C.,1141,4000,29%,2,1276,1006
 ,Lithuania,Utena Juventus,1012,9000,11%,3,1204,893
-,Bosnia and Herzegovina,KK Igokea,775,3050,25%,2,950,600
+,Bosnia and Herzegovina,KK Igokea,817,3050,27%,3,950,600
 ,Israel,Hapoel Holon,,,,0,,
 ,,END
 
@@ -109,7 +109,7 @@
 ,Romania,CSM Oradea,1904,5200,37%,3,2457,1571
 ,Germany,Wurzburg Baskets,1820,3140,58%,5,2100,1600
 ,Latvia,BK VEF Riga,1679,2400,70%,3,1741,1628
-,Slovakia,BC Prievidza,1548,3400,46%,3,1733,1317
+,Slovakia,BC Prievidza,1570,3400,46%,4,1733,1317
 ,Belgium,BC Oostende,1479,5000,30%,3,1678,1321
 ,Poland,King Wilki Morskie Szczecin,1412,3899,36%,3,1588,1301
 ,Kosovo,KB Trepca,1333,2300,58%,3,1500,1000
@@ -126,7 +126,7 @@
 ,Bulgaria,BC Lokomotiv Plovdiv,912,1600,57%,4,1100,700
 ,Switzerland,Lions de Geneve,884,3260,27%,5,1100,720
 ,Czech Republic,BK Opava,864,3006,29%,3,950,750
-,Hungary,Szolnoki Olaj,859,3200,27%,3,977,800
+,Hungary,Szolnoki Olajbanyasz,859,3200,27%,3,977,800
 ,Croatia,KK Split,733,10941,7%,3,1000,500
 ,Estonia,BC Kalev/Cramo,718,1800,40%,3,779,662
 ,Greece,Mykonos B.C.,650,1014,64%,4,800,450
@@ -142,8 +142,8 @@
 ,Azerbaijan,Neftchi SC,340,4750,7%,3,400,300
 ,Portugal,Sporting CP,329,3001,11%,3,390,296
 ,Slovakia,Nitra Blue Wings,322,2000,16%,4,550,190
+,Austria,BC Vienna,239,1530,16%,4,350,152
 ,United Kingdom,Manchester Basketball,237,2000,12%,3,275,200
-,Austria,BC Vienna,202,1530,13%,3,250,152
 ,Cyprus,Keravnos B.C.,200,2000,10%,3,250,150
 ,Turkey,Esenler Erokspor,120,3200,4%,3,150,100
 ,Georgia,BC Batumi 2010,78,9700,1%,4,100,45
