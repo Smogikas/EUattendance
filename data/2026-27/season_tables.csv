@@ -1,16 +1,16 @@
 ,Euroleague 26/27
 ,Nation,Club,Average attendance,Available arena capacity,Filling rate,Games,Highest attendance,Lowest attendance
 ,Greece,Panathinaikos B.C.,17041,19009,90%,8,19073,14633
-,Lithuania,Žalgiris Kaunas,14922,15415,97%,7,15267,14618
+,Lithuania,Žalgiris Kaunas,14880,15415,97%,8,15267,14585
 ,Serbia,KK Crvena zvezda,14629,21000,70%,7,16420,11765
 ,Serbia,KK Partizan,14495,19143,76%,7,20073,7032
-,Spain,Valencia Basket,12400,15600,79%,8,14310,10361
+,Spain,Valencia Basket,12381,15600,79%,9,14310,10361
 ,Germany,Bayern Munich,9480,11500,82%,7,11500,7832
 ,Spain,Real Madrid Baloncesto,9104,13109,69%,7,11587,6723
-,Turkey,Fenerbahce Istanbul,8100,13500,60%,8,8850,7214
+,Turkey,Fenerbahce Istanbul,8480,13500,63%,9,11521,7214
 ,France,ASVEL Basket,7558,11652,65%,8,8712,5282
-,France,Paris Basketball,6797,9093,75%,7,11774,3746
-,Italy,Olimpia Milano,6531,12700,51%,8,7203,5891
+,France,Paris Basketball,6986,8995,78%,8,11774,3746
+,Italy,Olimpia Milano,6596,12700,52%,9,7203,5891
 ,Greece,Olympiacos B.C.,6376,9025,71%,8,8238,5129
 ,Turkey,Besiktas J.K.,6282,10000,63%,8,8500,3323
 ,Spain,Saski Baskonia,5892,15504,38%,8,8136,2186
@@ -18,7 +18,7 @@
 ,United Arab Emirates,Dubai Basketball,5613,15000,37%,7,7313,2700
 ,Italy,Virtus Bologna,5419,5570,97%,6,5478,5167
 ,Spain,FC Barcelona Basquet,5144,7786,66%,8,6004,3637
-,Israel,Hapoel Tel Aviv,986,8824,11%,5,3428,218
+,Israel,Hapoel Tel Aviv,969,9415,10%,6,3428,218
 ,Israel,Maccabi Tel Aviv,723,8000,9%,7,2313,88
 ,,END
 
@@ -77,14 +77,14 @@
 ,France,Cholet Basket,3779,5191,73%,2,4023,3535
 ,Spain,Club Joventut Badalona,3160,12760,25%,3,3429,2805
 ,Hungary,Falco Szombathely,3030,3070,99%,2,3050,3010
-,Turkey,Trabzonspor B.K.,2613,7500,35%,2,2926,2300
-,Italy,Pallacanestro Varese,2410,5677,42%,2,2481,2340
+,Turkey,Trabzonspor B.K.,2542,7500,34%,3,2926,2300
+,Italy,Pallacanestro Varese,2510,5677,44%,2,2540,2481
 ,Belgium,Antwerp Giants,2168,5218,42%,2,2233,2104
 ,Turkey,Galatasaray S.K.,2035,16500,12%,2,2847,1223
 ,Germany,Rasta Vechta,2023,3140,64%,2,2218,1828
 ,Italy,Pallacanestro Reggiana,2006,4530,44%,2,2197,1816
-,France,Nanterre 92,1942,3000,65%,1,1942,1942
 ,Finland,Salon Vilpas,1919,2770,69%,1,1919,1919
+,France,Nanterre 92,1887,3000,63%,2,1942,1832
 ,Croatia,KK Cibona,1857,5400,34%,3,2201,1300
 ,Portugal,FC Porto,1727,3875,45%,1,1727,1727
 ,Serbia,KK Spartak Subotica,1724,3500,49%,3,1890,1594
@@ -135,9 +135,9 @@
 ,Bulgaria,BC Rilski Sportist,483,2767,17%,3,500,450
 ,Romania,CS Dinamo Bucharest,480,2538,19%,4,1200,200
 ,Azerbaijan,LANDAU Lions,476,2000,24%,4,575,300
-,Azerbaijan,Gence BC,447,3050,15%,3,542,300
 ,Romania,SCM Universitatea Craiova,433,4215,10%,5,800,235
 ,Cyprus,AEK Larnaca B.C.,417,2000,21%,3,600,300
+,Azerbaijan,Gence BC,410,3050,13%,4,542,300
 ,Azerbaijan,Neftchi SC,395,4062,10%,4,560,300
 ,Portugal,SL Benfica,379,2456,15%,3,386,366
 ,Portugal,Sporting CP,329,3001,11%,3,390,296
