@@ -725,6 +725,12 @@
 "arena": "Unipol Forum",
 "match": "exact"
 },
+"Unipol Hall": {
+"capacity": 10500,
+"src": "arenas",
+"arena": "Unipol Hall",
+"match": "exact"
+},
 "University of Tartu Sports Hall": {
 "capacity": 2600,
 "src": "arenas",

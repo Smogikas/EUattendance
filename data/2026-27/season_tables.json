@@ -5,13 +5,24 @@
    {
     "nation": "Greece",
     "club": "Panathinaikos B.C.",
-    "average_attendance": 17041,
-    "weighted_capacity": 19009,
-    "filling_rate": 0.8965,
-    "games_with_attendance": 8,
-    "home_games": 8,
+    "average_attendance": 17260,
+    "weighted_capacity": 19010,
+    "filling_rate": 0.908,
+    "games_with_attendance": 9,
+    "home_games": 9,
     "highest": 19073,
     "lowest": 14633
+   },
+   {
+    "nation": "Serbia",
+    "club": "KK Partizan",
+    "average_attendance": 15192,
+    "weighted_capacity": 19375,
+    "filling_rate": 0.7841,
+    "games_with_attendance": 8,
+    "home_games": 8,
+    "highest": 20073,
+    "lowest": 7032
    },
    {
     "nation": "Lithuania",
@@ -34,17 +45,6 @@
     "home_games": 7,
     "highest": 16420,
     "lowest": 11765
-   },
-   {
-    "nation": "Serbia",
-    "club": "KK Partizan",
-    "average_attendance": 14495,
-    "weighted_capacity": 19143,
-    "filling_rate": 0.7572,
-    "games_with_attendance": 7,
-    "home_games": 7,
-    "highest": 20073,
-    "lowest": 7032
    },
    {
     "nation": "Spain",
@@ -157,6 +157,28 @@
     "lowest": 2186
    },
    {
+    "nation": "Italy",
+    "club": "Virtus Bologna",
+    "average_attendance": 5752,
+    "weighted_capacity": 6274,
+    "filling_rate": 0.9167,
+    "games_with_attendance": 7,
+    "home_games": 8,
+    "highest": 7746,
+    "lowest": 5167
+   },
+   {
+    "nation": "United Arab Emirates",
+    "club": "Dubai Basketball",
+    "average_attendance": 5656,
+    "weighted_capacity": 15000,
+    "filling_rate": 0.3771,
+    "games_with_attendance": 8,
+    "home_games": 8,
+    "highest": 7313,
+    "lowest": 2700
+   },
+   {
     "nation": "Turkey",
     "club": "Anadolu Efes S.K.",
     "average_attendance": 5656,
@@ -166,28 +188,6 @@
     "home_games": 8,
     "highest": 9923,
     "lowest": 3603
-   },
-   {
-    "nation": "United Arab Emirates",
-    "club": "Dubai Basketball",
-    "average_attendance": 5613,
-    "weighted_capacity": 15000,
-    "filling_rate": 0.3742,
-    "games_with_attendance": 7,
-    "home_games": 7,
-    "highest": 7313,
-    "lowest": 2700
-   },
-   {
-    "nation": "Italy",
-    "club": "Virtus Bologna",
-    "average_attendance": 5419,
-    "weighted_capacity": 5570,
-    "filling_rate": 0.973,
-    "games_with_attendance": 6,
-    "home_games": 7,
-    "highest": 5478,
-    "lowest": 5167
    },
    {
     "nation": "Spain",
