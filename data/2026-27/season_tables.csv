@@ -4,22 +4,22 @@
 ,Serbia,KK Partizan,15192,19375,78%,8,20073,7032
 ,Lithuania,Žalgiris Kaunas,14880,15415,97%,8,15267,14585
 ,Serbia,KK Crvena zvezda,14629,21000,70%,7,16420,11765
-,Spain,Valencia Basket,12381,15600,79%,9,14310,10361
+,Spain,Valencia Basket,12400,15600,79%,10,14310,10361
 ,Germany,Bayern Munich,9480,11500,82%,7,11500,7832
-,Spain,Real Madrid Baloncesto,9104,13109,69%,7,11587,6723
-,Turkey,Fenerbahce Istanbul,8480,13500,63%,9,11521,7214
+,Spain,Real Madrid Baloncesto,8937,13109,68%,8,11587,6723
+,Turkey,Fenerbahce Istanbul,7958,12823,62%,10,11521,3259
 ,France,ASVEL Basket,7558,11652,65%,8,8712,5282
-,France,Paris Basketball,6986,8995,78%,8,11774,3746
+,France,Paris Basketball,7093,8885,80%,9,11774,3746
 ,Italy,Olimpia Milano,6596,12700,52%,9,7203,5891
 ,Greece,Olympiacos B.C.,6376,9025,71%,8,8238,5129
 ,Turkey,Besiktas J.K.,6282,10000,63%,8,8500,3323
 ,Spain,Saski Baskonia,5892,15504,38%,8,8136,2186
-,Italy,Virtus Bologna,5752,6274,92%,7,7746,5167
+,Italy,Virtus Bologna,5868,6802,86%,8,7746,5167
 ,United Arab Emirates,Dubai Basketball,5656,15000,38%,8,7313,2700
-,Turkey,Anadolu Efes S.K.,5656,10000,57%,8,9923,3603
+,Turkey,Anadolu Efes S.K.,5431,10000,54%,9,9923,3603
 ,Spain,FC Barcelona Basquet,5144,7786,66%,8,6004,3637
 ,Israel,Hapoel Tel Aviv,969,9415,10%,6,3428,218
-,Israel,Maccabi Tel Aviv,723,8000,9%,7,2313,88
+,Israel,Maccabi Tel Aviv,805,8000,10%,8,2313,88
 ,,END
 
 
@@ -33,12 +33,12 @@
 ,Latvia,Rigas Zelli,4298,11200,38%,4,5388,3241
 ,France,Le Mans Sarthe Basket,3724,6023,62%,5,3972,3484
 ,Germany,Ratiopharm Ulm,3674,6000,61%,4,5200,2160
-,Germany,Rostock Seawolves,3467,5000,69%,4,4620,2753
-,Spain,Basquet Manresa,3450,5000,69%,4,4212,2730
+,Germany,Rostock Seawolves,3416,5000,68%,5,4620,2753
+,Spain,Basquet Manresa,3382,5000,68%,5,4212,2730
 ,France,JL Bourg Basket,3381,3548,95%,4,3500,3200
 ,Spain,CB Canarias Tenerife,3037,5100,60%,5,3374,2769
 ,Germany,Niners Chemnitz,3017,5000,60%,5,3817,2482
-,Italy,Napoli Basket,2662,3980,67%,2,3000,2323
+,Italy,Napoli Basket,2874,3980,72%,3,3300,2323
 ,Lithuania,BC Šiauliai,2527,5500,46%,5,3382,2041
 ,Italy,Aquila Trento,2473,4360,57%,5,2823,2113
 ,Italy,Umana Reyer Venezia,2315,3509,66%,4,2518,2143
@@ -47,14 +47,14 @@
 ,United Kingdom,London Lions,2055,6000,34%,4,3788,1309
 ,Turkey,Bahcesehir Koleji,1997,16500,12%,5,3127,1003
 ,Montenegro,KK Buducnost,1940,6000,32%,4,3200,1230
-,Italy,Derthona Basket,1776,5000,36%,5,1911,1521
+,Italy,Derthona Basket,1926,5000,39%,6,2677,1521
+,Germany,Frankfurt Skyliners,1768,5002,35%,6,3200,1145
 ,Italy,Maxima Roma,1672,7350,23%,4,2178,1208
 ,Lithuania,Neptūnas Klaipėda,1645,6200,27%,5,1757,1530
 ,Turkey,Tofas Bursa,1636,7500,22%,4,2168,1102
-,Germany,Frankfurt Skyliners,1481,5002,30%,5,1666,1145
 ,Lithuania,Lietkabelis Panevėžys,1339,5600,24%,5,1487,1212
 ,Italy,BC Roma SPQR,836,3500,24%,5,1000,700
-,Bulgaria,BC Balkan Botevgrad,560,3500,16%,5,800,250
+,Bulgaria,BC Balkan Botevgrad,542,3500,15%,6,800,250
 ,Israel,Hapoel Jerusalem,126,5000,3%,4,227,60
 ,Bosnia and Herzegovina,KK Bosna Royal,,,,0,,
 ,,END
@@ -66,7 +66,7 @@
 ,Spain,Unicaja Malaga,6424,10699,60%,2,6478,6370
 ,Lithuania,Rytas Vilnius,4575,9000,51%,3,5267,4055
 ,Spain,Bilbao Surne Basket,4536,10014,45%,2,4672,4400
-,Poland,Legia Warszawa,4407,6304,70%,1,4407,4407
+,Poland,Legia Warszawa,4394,6304,70%,2,4407,4382
 ,Czech Republic,BK Pardubice,4380,10300,43%,1,4380,4380
 ,France,SIG Strasbourg,4296,6200,69%,2,4758,3833
 ,Germany,Telekom Baskets Bonn,4222,6000,70%,2,4397,4046
@@ -79,11 +79,11 @@
 ,Hungary,Falco Szombathely,3030,3070,99%,2,3050,3010
 ,Turkey,Trabzonspor B.K.,2542,7500,34%,3,2926,2300
 ,Italy,Pallacanestro Varese,2510,5677,44%,2,2540,2481
+,Finland,Salon Vilpas,2418,2843,85%,2,2916,1919
 ,Belgium,Antwerp Giants,2168,5218,42%,2,2233,2104
+,Italy,Pallacanestro Reggiana,2124,4530,47%,3,2358,1816
 ,Turkey,Galatasaray S.K.,2035,16500,12%,2,2847,1223
 ,Germany,Rasta Vechta,2023,3140,64%,2,2218,1828
-,Italy,Pallacanestro Reggiana,2006,4530,44%,2,2197,1816
-,Finland,Salon Vilpas,1919,2770,69%,1,1919,1919
 ,France,Nanterre 92,1887,3000,63%,2,1942,1832
 ,Croatia,KK Cibona,1857,5400,34%,3,2201,1300
 ,Portugal,FC Porto,1727,3875,45%,1,1727,1727
@@ -100,21 +100,21 @@
 ,FIBA Europe Cup 26/27
 ,Nation,Club,Average attendance,Available arena capacity,Filling rate,Games,Highest attendance,Lowest attendance
 ,Germany,Gladiators Trier,4150,5495,76%,4,4329,4016
-,France,SLUC Nancy Basket,4110,6027,68%,4,4554,3805
+,France,SLUC Nancy Basket,4096,6027,68%,5,4554,3805
 ,Poland,Zastal Zielona Gora,3600,5080,71%,5,4335,3032
-,France,Elan Chalon,3197,4540,70%,3,3360,3000
+,France,Elan Chalon,3335,4540,73%,4,3750,3000
 ,Spain,Basquet Girona,2351,5750,41%,4,2873,2167
 ,Greece,Kolossos Rodou B.C.,2000,3400,59%,1,2000,2000
-,Turkey,Denizli Basket,1918,5000,38%,4,2500,1200
 ,Romania,CSM Oradea,1904,5200,37%,3,2457,1571
+,Turkey,Denizli Basket,1835,5000,37%,5,2500,1200
 ,Germany,Wurzburg Baskets,1820,3140,58%,5,2100,1600
+,Belgium,BC Oostende,1635,5000,33%,4,2104,1321
 ,Latvia,BK VEF Riga,1574,2400,66%,4,1741,1259
 ,Slovakia,BC Prievidza,1570,3400,46%,4,1733,1317
-,Belgium,BC Oostende,1479,5000,30%,3,1678,1321
 ,Poland,King Wilki Morskie Szczecin,1339,3322,40%,4,1588,1120
 ,Kosovo,KB Trepca,1333,2300,58%,3,1500,1000
-,Slovakia,BK Patrioti Levice,1154,2250,51%,3,1212,1107
 ,Kosovo,KB Bashkimi,1100,3000,37%,4,2000,400
+,Slovakia,BK Patrioti Levice,1087,2250,48%,4,1212,886
 ,Denmark,Bakken Bears,1074,1800,60%,3,1600,711
 ,Poland,Dziki Warszawa,1049,1298,81%,4,1204,857
 ,Estonia,Tartu Ulikool,1007,2600,39%,4,1113,731
@@ -128,7 +128,7 @@
 ,Hungary,Szolnoki Olajbanyasz,832,3200,26%,4,977,750
 ,Czech Republic,BK Opava,803,3006,27%,4,950,620
 ,Croatia,KK Split,800,10941,7%,4,1000,500
-,Estonia,BC Kalev/Cramo,718,1800,40%,3,779,662
+,Estonia,BC Kalev/Cramo,735,1800,41%,4,784,662
 ,Greece,Mykonos B.C.,650,1014,64%,4,800,450
 ,Greece,Promitheas Patras B.C.,513,4200,12%,3,798,355
 ,Estonia,BC Parnu,507,1820,28%,4,564,458

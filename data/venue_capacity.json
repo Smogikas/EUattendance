@@ -131,6 +131,12 @@
 "arena": "Bilbao Arena",
 "match": "exact"
 },
+"Bmw Park": {
+"capacity": 6731,
+"src": "arenas",
+"arena": "BMW Park München",
+"match": "exact"
+},
 "Brose Arena": {
 "capacity": 5700,
 "src": "arenas",
