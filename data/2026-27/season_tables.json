@@ -5,11 +5,11 @@
    {
     "nation": "Greece",
     "club": "Panathinaikos B.C.",
-    "average_attendance": 17260,
-    "weighted_capacity": 19010,
-    "filling_rate": 0.908,
-    "games_with_attendance": 9,
-    "home_games": 9,
+    "average_attendance": 17243,
+    "weighted_capacity": 19009,
+    "filling_rate": 0.9071,
+    "games_with_attendance": 10,
+    "home_games": 10,
     "highest": 19073,
     "lowest": 14633
    },
@@ -137,11 +137,11 @@
    {
     "nation": "Turkey",
     "club": "Besiktas J.K.",
-    "average_attendance": 6282,
+    "average_attendance": 5991,
     "weighted_capacity": 10000,
-    "filling_rate": 0.6281,
-    "games_with_attendance": 8,
-    "home_games": 8,
+    "filling_rate": 0.5991,
+    "games_with_attendance": 9,
+    "home_games": 9,
     "highest": 8500,
     "lowest": 3323
    },
@@ -227,11 +227,11 @@
    {
     "nation": "Turkey",
     "club": "Turk Telekom B.K.",
-    "average_attendance": 6885,
+    "average_attendance": 6770,
     "weighted_capacity": 10400,
-    "filling_rate": 0.662,
-    "games_with_attendance": 4,
-    "home_games": 4,
+    "filling_rate": 0.651,
+    "games_with_attendance": 5,
+    "home_games": 5,
     "highest": 7647,
     "lowest": 6313
    },
@@ -258,26 +258,26 @@
     "lowest": 5832
    },
    {
-    "nation": "Romania",
-    "club": "U-BT Cluj - Napoca",
-    "average_attendance": 5794,
-    "weighted_capacity": 10000,
-    "filling_rate": 0.5794,
-    "games_with_attendance": 4,
-    "home_games": 4,
-    "highest": 6147,
-    "lowest": 5238
-   },
-   {
     "nation": "Greece",
     "club": "PAOK BC",
-    "average_attendance": 5766,
+    "average_attendance": 5858,
     "weighted_capacity": 8142,
-    "filling_rate": 0.7081,
-    "games_with_attendance": 3,
-    "home_games": 4,
+    "filling_rate": 0.7194,
+    "games_with_attendance": 4,
+    "home_games": 5,
     "highest": 7252,
     "lowest": 4450
+   },
+   {
+    "nation": "Romania",
+    "club": "U-BT Cluj - Napoca",
+    "average_attendance": 5392,
+    "weighted_capacity": 10000,
+    "filling_rate": 0.5392,
+    "games_with_attendance": 5,
+    "home_games": 5,
+    "highest": 6147,
+    "lowest": 3788
    },
    {
     "nation": "Latvia",
@@ -324,6 +324,17 @@
     "lowest": 2753
    },
    {
+    "nation": "France",
+    "club": "JL Bourg Basket",
+    "average_attendance": 3383,
+    "weighted_capacity": 3548,
+    "filling_rate": 0.9536,
+    "games_with_attendance": 5,
+    "home_games": 5,
+    "highest": 3500,
+    "lowest": 3200
+   },
+   {
     "nation": "Spain",
     "club": "Basquet Manresa",
     "average_attendance": 3382,
@@ -333,17 +344,6 @@
     "home_games": 5,
     "highest": 4212,
     "lowest": 2730
-   },
-   {
-    "nation": "France",
-    "club": "JL Bourg Basket",
-    "average_attendance": 3381,
-    "weighted_capacity": 3548,
-    "filling_rate": 0.9529,
-    "games_with_attendance": 4,
-    "home_games": 4,
-    "highest": 3500,
-    "lowest": 3200
    },
    {
     "nation": "Spain",
@@ -379,6 +379,17 @@
     "lowest": 2323
    },
    {
+    "nation": "Slovenia",
+    "club": "KK Cedevita Olimpija",
+    "average_attendance": 2713,
+    "weighted_capacity": 12480,
+    "filling_rate": 0.2174,
+    "games_with_attendance": 5,
+    "home_games": 5,
+    "highest": 4309,
+    "lowest": 1512
+   },
+   {
     "nation": "Lithuania",
     "club": "BC Šiauliai",
     "average_attendance": 2527,
@@ -412,17 +423,6 @@
     "lowest": 2143
    },
    {
-    "nation": "Slovenia",
-    "club": "KK Cedevita Olimpija",
-    "average_attendance": 2314,
-    "weighted_capacity": 12480,
-    "filling_rate": 0.1854,
-    "games_with_attendance": 4,
-    "home_games": 4,
-    "highest": 3756,
-    "lowest": 1512
-   },
-   {
     "nation": "Poland",
     "club": "Slask Wroclaw",
     "average_attendance": 2302,
@@ -445,6 +445,17 @@
     "lowest": 1309
    },
    {
+    "nation": "Montenegro",
+    "club": "KK Buducnost",
+    "average_attendance": 2001,
+    "weighted_capacity": 6000,
+    "filling_rate": 0.3335,
+    "games_with_attendance": 5,
+    "home_games": 5,
+    "highest": 3200,
+    "lowest": 1230
+   },
+   {
     "nation": "Turkey",
     "club": "Bahcesehir Koleji",
     "average_attendance": 1997,
@@ -454,17 +465,6 @@
     "home_games": 5,
     "highest": 3127,
     "lowest": 1003
-   },
-   {
-    "nation": "Montenegro",
-    "club": "KK Buducnost",
-    "average_attendance": 1940,
-    "weighted_capacity": 6000,
-    "filling_rate": 0.3233,
-    "games_with_attendance": 4,
-    "home_games": 4,
-    "highest": 3200,
-    "lowest": 1230
    },
    {
     "nation": "Italy",
@@ -487,6 +487,17 @@
     "home_games": 6,
     "highest": 3200,
     "lowest": 1145
+   },
+   {
+    "nation": "Bosnia and Herzegovina",
+    "club": "KK Bosna Royal",
+    "average_attendance": 1700,
+    "weighted_capacity": 12000,
+    "filling_rate": 0.1417,
+    "games_with_attendance": 1,
+    "home_games": 5,
+    "highest": 1700,
+    "lowest": 1700
    },
    {
     "nation": "Italy",
@@ -557,24 +568,13 @@
    {
     "nation": "Israel",
     "club": "Hapoel Jerusalem",
-    "average_attendance": 126,
+    "average_attendance": 116,
     "weighted_capacity": 5000,
-    "filling_rate": 0.0251,
-    "games_with_attendance": 4,
-    "home_games": 4,
+    "filling_rate": 0.0232,
+    "games_with_attendance": 5,
+    "home_games": 5,
     "highest": 227,
     "lowest": 60
-   },
-   {
-    "nation": "Bosnia and Herzegovina",
-    "club": "KK Bosna Royal",
-    "average_attendance": null,
-    "weighted_capacity": null,
-    "filling_rate": null,
-    "games_with_attendance": 0,
-    "home_games": 4,
-    "highest": null,
-    "lowest": null
    }
   ],
   "bcl": [
@@ -640,7 +640,7 @@
     "weighted_capacity": 10300,
     "filling_rate": 0.4252,
     "games_with_attendance": 1,
-    "home_games": 1,
+    "home_games": 2,
     "highest": 4380,
     "lowest": 4380
    },
@@ -662,7 +662,7 @@
     "weighted_capacity": 6000,
     "filling_rate": 0.7036,
     "games_with_attendance": 2,
-    "home_games": 2,
+    "home_games": 3,
     "highest": 4397,
     "lowest": 4046
    },
@@ -739,7 +739,7 @@
     "weighted_capacity": 3070,
     "filling_rate": 0.987,
     "games_with_attendance": 2,
-    "home_games": 2,
+    "home_games": 3,
     "highest": 3050,
     "lowest": 3010
    },
@@ -849,7 +849,7 @@
     "weighted_capacity": 3875,
     "filling_rate": 0.4457,
     "games_with_attendance": 1,
-    "home_games": 1,
+    "home_games": 2,
     "highest": 1727,
     "lowest": 1727
    },
@@ -935,11 +935,11 @@
    {
     "nation": "Germany",
     "club": "Gladiators Trier",
-    "average_attendance": 4150,
+    "average_attendance": 4179,
     "weighted_capacity": 5495,
-    "filling_rate": 0.7551,
-    "games_with_attendance": 4,
-    "home_games": 4,
+    "filling_rate": 0.7605,
+    "games_with_attendance": 5,
+    "home_games": 5,
     "highest": 4329,
     "lowest": 4016
    },
@@ -979,13 +979,13 @@
    {
     "nation": "Spain",
     "club": "Basquet Girona",
-    "average_attendance": 2351,
+    "average_attendance": 2266,
     "weighted_capacity": 5750,
-    "filling_rate": 0.4089,
-    "games_with_attendance": 4,
-    "home_games": 4,
+    "filling_rate": 0.394,
+    "games_with_attendance": 5,
+    "home_games": 5,
     "highest": 2873,
-    "lowest": 2167
+    "lowest": 1923
    },
    {
     "nation": "Greece",
@@ -999,17 +999,6 @@
     "lowest": 2000
    },
    {
-    "nation": "Romania",
-    "club": "CSM Oradea",
-    "average_attendance": 1904,
-    "weighted_capacity": 5200,
-    "filling_rate": 0.3662,
-    "games_with_attendance": 3,
-    "home_games": 3,
-    "highest": 2457,
-    "lowest": 1571
-   },
-   {
     "nation": "Turkey",
     "club": "Denizli Basket",
     "average_attendance": 1835,
@@ -1019,6 +1008,17 @@
     "home_games": 5,
     "highest": 2500,
     "lowest": 1200
+   },
+   {
+    "nation": "Romania",
+    "club": "CSM Oradea",
+    "average_attendance": 1822,
+    "weighted_capacity": 5200,
+    "filling_rate": 0.3505,
+    "games_with_attendance": 4,
+    "home_games": 4,
+    "highest": 2457,
+    "lowest": 1571
    },
    {
     "nation": "Germany",
@@ -1065,6 +1065,17 @@
     "lowest": 1317
    },
    {
+    "nation": "Kosovo",
+    "club": "KB Trepca",
+    "average_attendance": 1450,
+    "weighted_capacity": 2300,
+    "filling_rate": 0.6304,
+    "games_with_attendance": 4,
+    "home_games": 4,
+    "highest": 1800,
+    "lowest": 1000
+   },
+   {
     "nation": "Poland",
     "club": "King Wilki Morskie Szczecin",
     "average_attendance": 1339,
@@ -1074,17 +1085,6 @@
     "home_games": 4,
     "highest": 1588,
     "lowest": 1120
-   },
-   {
-    "nation": "Kosovo",
-    "club": "KB Trepca",
-    "average_attendance": 1333,
-    "weighted_capacity": 2300,
-    "filling_rate": 0.5797,
-    "games_with_attendance": 3,
-    "home_games": 3,
-    "highest": 1500,
-    "lowest": 1000
    },
    {
     "nation": "Kosovo",
@@ -1098,6 +1098,17 @@
     "lowest": 400
    },
    {
+    "nation": "Denmark",
+    "club": "Bakken Bears",
+    "average_attendance": 1093,
+    "weighted_capacity": 1800,
+    "filling_rate": 0.6072,
+    "games_with_attendance": 4,
+    "home_games": 4,
+    "highest": 1600,
+    "lowest": 711
+   },
+   {
     "nation": "Slovakia",
     "club": "BK Patrioti Levice",
     "average_attendance": 1087,
@@ -1109,24 +1120,13 @@
     "lowest": 886
    },
    {
-    "nation": "Denmark",
-    "club": "Bakken Bears",
-    "average_attendance": 1074,
-    "weighted_capacity": 1800,
-    "filling_rate": 0.5967,
-    "games_with_attendance": 3,
-    "home_games": 3,
-    "highest": 1600,
-    "lowest": 711
-   },
-   {
     "nation": "Poland",
     "club": "Dziki Warszawa",
-    "average_attendance": 1049,
+    "average_attendance": 1054,
     "weighted_capacity": 1298,
-    "filling_rate": 0.8082,
-    "games_with_attendance": 4,
-    "home_games": 4,
+    "filling_rate": 0.8122,
+    "games_with_attendance": 5,
+    "home_games": 5,
     "highest": 1204,
     "lowest": 857
    },
@@ -1164,24 +1164,13 @@
     "lowest": 900
    },
    {
-    "nation": "Turkey",
-    "club": "Korfez Basket",
-    "average_attendance": 936,
-    "weighted_capacity": 5000,
-    "filling_rate": 0.1872,
-    "games_with_attendance": 4,
-    "home_games": 4,
-    "highest": 2123,
-    "lowest": 221
-   },
-   {
     "nation": "Greece",
     "club": "Iraklis B.C.",
-    "average_attendance": 933,
+    "average_attendance": 926,
     "weighted_capacity": 2580,
-    "filling_rate": 0.3615,
-    "games_with_attendance": 4,
-    "home_games": 4,
+    "filling_rate": 0.359,
+    "games_with_attendance": 5,
+    "home_games": 5,
     "highest": 1500,
     "lowest": 578
    },
@@ -1217,6 +1206,17 @@
     "home_games": 5,
     "highest": 1100,
     "lowest": 700
+   },
+   {
+    "nation": "Turkey",
+    "club": "Korfez Basket",
+    "average_attendance": 849,
+    "weighted_capacity": 5000,
+    "filling_rate": 0.1698,
+    "games_with_attendance": 5,
+    "home_games": 5,
+    "highest": 2123,
+    "lowest": 221
    },
    {
     "nation": "Hungary",
@@ -1274,39 +1274,6 @@
     "lowest": 450
    },
    {
-    "nation": "Greece",
-    "club": "Promitheas Patras B.C.",
-    "average_attendance": 513,
-    "weighted_capacity": 4200,
-    "filling_rate": 0.1222,
-    "games_with_attendance": 3,
-    "home_games": 4,
-    "highest": 798,
-    "lowest": 355
-   },
-   {
-    "nation": "Estonia",
-    "club": "BC Parnu",
-    "average_attendance": 507,
-    "weighted_capacity": 1820,
-    "filling_rate": 0.2784,
-    "games_with_attendance": 4,
-    "home_games": 4,
-    "highest": 564,
-    "lowest": 458
-   },
-   {
-    "nation": "Bulgaria",
-    "club": "BC Rilski Sportist",
-    "average_attendance": 483,
-    "weighted_capacity": 2767,
-    "filling_rate": 0.1747,
-    "games_with_attendance": 3,
-    "home_games": 3,
-    "highest": 500,
-    "lowest": 450
-   },
-   {
     "nation": "Romania",
     "club": "CS Dinamo Bucharest",
     "average_attendance": 480,
@@ -1329,6 +1296,39 @@
     "lowest": 300
    },
    {
+    "nation": "Estonia",
+    "club": "BC Parnu",
+    "average_attendance": 469,
+    "weighted_capacity": 1820,
+    "filling_rate": 0.2577,
+    "games_with_attendance": 5,
+    "home_games": 5,
+    "highest": 564,
+    "lowest": 318
+   },
+   {
+    "nation": "Bulgaria",
+    "club": "BC Rilski Sportist",
+    "average_attendance": 462,
+    "weighted_capacity": 2825,
+    "filling_rate": 0.1637,
+    "games_with_attendance": 4,
+    "home_games": 4,
+    "highest": 500,
+    "lowest": 400
+   },
+   {
+    "nation": "Greece",
+    "club": "Promitheas Patras B.C.",
+    "average_attendance": 456,
+    "weighted_capacity": 4200,
+    "filling_rate": 0.1086,
+    "games_with_attendance": 4,
+    "home_games": 5,
+    "highest": 798,
+    "lowest": 284
+   },
+   {
     "nation": "Romania",
     "club": "SCM Universitatea Craiova",
     "average_attendance": 433,
@@ -1340,17 +1340,6 @@
     "lowest": 235
    },
    {
-    "nation": "Cyprus",
-    "club": "AEK Larnaca B.C.",
-    "average_attendance": 417,
-    "weighted_capacity": 2000,
-    "filling_rate": 0.2083,
-    "games_with_attendance": 3,
-    "home_games": 3,
-    "highest": 600,
-    "lowest": 300
-   },
-   {
     "nation": "Azerbaijan",
     "club": "Gence BC",
     "average_attendance": 410,
@@ -1359,6 +1348,17 @@
     "games_with_attendance": 4,
     "home_games": 4,
     "highest": 542,
+    "lowest": 300
+   },
+   {
+    "nation": "Cyprus",
+    "club": "AEK Larnaca B.C.",
+    "average_attendance": 400,
+    "weighted_capacity": 2000,
+    "filling_rate": 0.2,
+    "games_with_attendance": 4,
+    "home_games": 4,
+    "highest": 600,
     "lowest": 300
    },
    {
@@ -1386,13 +1386,13 @@
    {
     "nation": "Portugal",
     "club": "Sporting CP",
-    "average_attendance": 329,
+    "average_attendance": 304,
     "weighted_capacity": 3001,
-    "filling_rate": 0.1095,
-    "games_with_attendance": 3,
-    "home_games": 3,
+    "filling_rate": 0.1011,
+    "games_with_attendance": 4,
+    "home_games": 4,
     "highest": 390,
-    "lowest": 296
+    "lowest": 228
    },
    {
     "nation": "Slovakia",
@@ -1430,22 +1430,22 @@
    {
     "nation": "Cyprus",
     "club": "Keravnos B.C.",
-    "average_attendance": 200,
+    "average_attendance": 188,
     "weighted_capacity": 2000,
-    "filling_rate": 0.1,
-    "games_with_attendance": 3,
-    "home_games": 3,
+    "filling_rate": 0.0938,
+    "games_with_attendance": 4,
+    "home_games": 4,
     "highest": 250,
     "lowest": 150
    },
    {
     "nation": "Turkey",
     "club": "Esenler Erokspor",
-    "average_attendance": 120,
+    "average_attendance": 115,
     "weighted_capacity": 3200,
-    "filling_rate": 0.0375,
-    "games_with_attendance": 3,
-    "home_games": 4,
+    "filling_rate": 0.0359,
+    "games_with_attendance": 4,
+    "home_games": 5,
     "highest": 150,
     "lowest": 100
    },

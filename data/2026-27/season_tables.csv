@@ -1,6 +1,6 @@
 ,Euroleague 26/27
 ,Nation,Club,Average attendance,Available arena capacity,Filling rate,Games,Highest attendance,Lowest attendance
-,Greece,Panathinaikos B.C.,17260,19010,91%,9,19073,14633
+,Greece,Panathinaikos B.C.,17243,19009,91%,10,19073,14633
 ,Serbia,KK Partizan,15192,19375,78%,8,20073,7032
 ,Lithuania,Žalgiris Kaunas,14880,15415,97%,8,15267,14585
 ,Serbia,KK Crvena zvezda,14629,21000,70%,7,16420,11765
@@ -12,7 +12,7 @@
 ,France,Paris Basketball,7093,8885,80%,9,11774,3746
 ,Italy,Olimpia Milano,6596,12700,52%,9,7203,5891
 ,Greece,Olympiacos B.C.,6376,9025,71%,8,8238,5129
-,Turkey,Besiktas J.K.,6282,10000,63%,8,8500,3323
+,Turkey,Besiktas J.K.,5991,10000,60%,9,8500,3323
 ,Spain,Saski Baskonia,5892,15504,38%,8,8136,2186
 ,Italy,Virtus Bologna,5868,6802,86%,8,7746,5167
 ,United Arab Emirates,Dubai Basketball,5656,15000,38%,8,7313,2700
@@ -25,38 +25,38 @@
 
 ,Eurocup 26/27
 ,Nation,Club,Average attendance,Available arena capacity,Filling rate,Games,Highest attendance,Lowest attendance
-,Turkey,Turk Telekom B.K.,6885,10400,66%,4,7647,6313
+,Turkey,Turk Telekom B.K.,6770,10400,65%,5,7647,6313
 ,Spain,CB San Pablo Burgos,6308,9604,66%,5,6896,5918
 ,Greece,Aris B.C.,5946,6200,96%,5,6004,5832
-,Romania,U-BT Cluj - Napoca,5794,10000,58%,4,6147,5238
-,Greece,PAOK BC,5766,8142,71%,3,7252,4450
+,Greece,PAOK BC,5858,8142,72%,4,7252,4450
+,Romania,U-BT Cluj - Napoca,5392,10000,54%,5,6147,3788
 ,Latvia,Rigas Zelli,4298,11200,38%,4,5388,3241
 ,France,Le Mans Sarthe Basket,3724,6023,62%,5,3972,3484
 ,Germany,Ratiopharm Ulm,3674,6000,61%,4,5200,2160
 ,Germany,Rostock Seawolves,3416,5000,68%,5,4620,2753
+,France,JL Bourg Basket,3383,3548,95%,5,3500,3200
 ,Spain,Basquet Manresa,3382,5000,68%,5,4212,2730
-,France,JL Bourg Basket,3381,3548,95%,4,3500,3200
 ,Spain,CB Canarias Tenerife,3037,5100,60%,5,3374,2769
 ,Germany,Niners Chemnitz,3017,5000,60%,5,3817,2482
 ,Italy,Napoli Basket,2874,3980,72%,3,3300,2323
+,Slovenia,KK Cedevita Olimpija,2713,12480,22%,5,4309,1512
 ,Lithuania,BC Šiauliai,2527,5500,46%,5,3382,2041
 ,Italy,Aquila Trento,2473,4360,57%,5,2823,2113
 ,Italy,Umana Reyer Venezia,2315,3509,66%,4,2518,2143
-,Slovenia,KK Cedevita Olimpija,2314,12480,19%,4,3756,1512
 ,Poland,Slask Wroclaw,2302,3000,77%,5,3000,1618
 ,United Kingdom,London Lions,2055,6000,34%,4,3788,1309
+,Montenegro,KK Buducnost,2001,6000,33%,5,3200,1230
 ,Turkey,Bahcesehir Koleji,1997,16500,12%,5,3127,1003
-,Montenegro,KK Buducnost,1940,6000,32%,4,3200,1230
 ,Italy,Derthona Basket,1926,5000,39%,6,2677,1521
 ,Germany,Frankfurt Skyliners,1768,5002,35%,6,3200,1145
+,Bosnia and Herzegovina,KK Bosna Royal,1700,12000,14%,1,1700,1700
 ,Italy,Maxima Roma,1672,7350,23%,4,2178,1208
 ,Lithuania,Neptūnas Klaipėda,1645,6200,27%,5,1757,1530
 ,Turkey,Tofas Bursa,1636,7500,22%,4,2168,1102
 ,Lithuania,Lietkabelis Panevėžys,1339,5600,24%,5,1487,1212
 ,Italy,BC Roma SPQR,836,3500,24%,5,1000,700
 ,Bulgaria,BC Balkan Botevgrad,542,3500,15%,6,800,250
-,Israel,Hapoel Jerusalem,126,5000,3%,4,227,60
-,Bosnia and Herzegovina,KK Bosna Royal,,,,0,,
+,Israel,Hapoel Jerusalem,116,5000,2%,5,227,60
 ,,END
 
 
@@ -99,53 +99,53 @@
 
 ,FIBA Europe Cup 26/27
 ,Nation,Club,Average attendance,Available arena capacity,Filling rate,Games,Highest attendance,Lowest attendance
-,Germany,Gladiators Trier,4150,5495,76%,4,4329,4016
+,Germany,Gladiators Trier,4179,5495,76%,5,4329,4016
 ,France,SLUC Nancy Basket,4096,6027,68%,5,4554,3805
 ,Poland,Zastal Zielona Gora,3600,5080,71%,5,4335,3032
 ,France,Elan Chalon,3335,4540,73%,4,3750,3000
-,Spain,Basquet Girona,2351,5750,41%,4,2873,2167
+,Spain,Basquet Girona,2266,5750,39%,5,2873,1923
 ,Greece,Kolossos Rodou B.C.,2000,3400,59%,1,2000,2000
-,Romania,CSM Oradea,1904,5200,37%,3,2457,1571
 ,Turkey,Denizli Basket,1835,5000,37%,5,2500,1200
+,Romania,CSM Oradea,1822,5200,35%,4,2457,1571
 ,Germany,Wurzburg Baskets,1820,3140,58%,5,2100,1600
 ,Belgium,BC Oostende,1635,5000,33%,4,2104,1321
 ,Latvia,BK VEF Riga,1574,2400,66%,4,1741,1259
 ,Slovakia,BC Prievidza,1570,3400,46%,4,1733,1317
+,Kosovo,KB Trepca,1450,2300,63%,4,1800,1000
 ,Poland,King Wilki Morskie Szczecin,1339,3322,40%,4,1588,1120
-,Kosovo,KB Trepca,1333,2300,58%,3,1500,1000
 ,Kosovo,KB Bashkimi,1100,3000,37%,4,2000,400
+,Denmark,Bakken Bears,1093,1800,61%,4,1600,711
 ,Slovakia,BK Patrioti Levice,1087,2250,48%,4,1212,886
-,Denmark,Bakken Bears,1074,1800,60%,3,1600,711
-,Poland,Dziki Warszawa,1049,1298,81%,4,1204,857
+,Poland,Dziki Warszawa,1054,1298,81%,5,1204,857
 ,Estonia,Tartu Ulikool,1007,2600,39%,4,1113,731
 ,Latvia,Valmiera Glass/ViA,947,1500,63%,5,1004,863
 ,Switzerland,Fribourg Olympic Basket,937,2789,34%,4,998,900
-,Turkey,Korfez Basket,936,5000,19%,4,2123,221
-,Greece,Iraklis B.C.,933,2580,36%,4,1500,578
+,Greece,Iraklis B.C.,926,2580,36%,5,1500,578
 ,Switzerland,Lions de Geneve,884,3260,27%,5,1100,720
 ,North Macedonia,KK MZT Skopje Aerodrom,875,5850,15%,4,2000,500
 ,Bulgaria,BC Lokomotiv Plovdiv,870,1600,54%,5,1100,700
+,Turkey,Korfez Basket,849,5000,17%,5,2123,221
 ,Hungary,Szolnoki Olajbanyasz,832,3200,26%,4,977,750
 ,Czech Republic,BK Opava,803,3006,27%,4,950,620
 ,Croatia,KK Split,800,10941,7%,4,1000,500
 ,Estonia,BC Kalev/Cramo,735,1800,41%,4,784,662
 ,Greece,Mykonos B.C.,650,1014,64%,4,800,450
-,Greece,Promitheas Patras B.C.,513,4200,12%,3,798,355
-,Estonia,BC Parnu,507,1820,28%,4,564,458
-,Bulgaria,BC Rilski Sportist,483,2767,17%,3,500,450
 ,Romania,CS Dinamo Bucharest,480,2538,19%,4,1200,200
 ,Azerbaijan,LANDAU Lions,476,2000,24%,4,575,300
+,Estonia,BC Parnu,469,1820,26%,5,564,318
+,Bulgaria,BC Rilski Sportist,462,2825,16%,4,500,400
+,Greece,Promitheas Patras B.C.,456,4200,11%,4,798,284
 ,Romania,SCM Universitatea Craiova,433,4215,10%,5,800,235
-,Cyprus,AEK Larnaca B.C.,417,2000,21%,3,600,300
 ,Azerbaijan,Gence BC,410,3050,13%,4,542,300
+,Cyprus,AEK Larnaca B.C.,400,2000,20%,4,600,300
 ,Azerbaijan,Neftchi SC,395,4062,10%,4,560,300
 ,Portugal,SL Benfica,379,2456,15%,3,386,366
-,Portugal,Sporting CP,329,3001,11%,3,390,296
+,Portugal,Sporting CP,304,3001,10%,4,390,228
 ,Slovakia,Nitra Blue Wings,286,2000,14%,5,550,138
 ,Austria,BC Vienna,239,1530,16%,4,350,152
 ,United Kingdom,Manchester Basketball,216,2000,11%,4,275,152
-,Cyprus,Keravnos B.C.,200,2000,10%,3,250,150
-,Turkey,Esenler Erokspor,120,3200,4%,3,150,100
+,Cyprus,Keravnos B.C.,188,2000,9%,4,250,150
+,Turkey,Esenler Erokspor,115,3200,4%,4,150,100
 ,Georgia,BC Batumi 2010,74,9700,1%,5,100,45
 ,,END
 
