@@ -634,17 +634,6 @@
     "lowest": 4382
    },
    {
-    "nation": "Czech Republic",
-    "club": "BK Pardubice",
-    "average_attendance": 4380,
-    "weighted_capacity": 10300,
-    "filling_rate": 0.4252,
-    "games_with_attendance": 1,
-    "home_games": 2,
-    "highest": 4380,
-    "lowest": 4380
-   },
-   {
     "nation": "France",
     "club": "SIG Strasbourg",
     "average_attendance": 4296,
@@ -658,12 +647,12 @@
    {
     "nation": "Germany",
     "club": "Telekom Baskets Bonn",
-    "average_attendance": 4222,
+    "average_attendance": 4289,
     "weighted_capacity": 6000,
-    "filling_rate": 0.7036,
-    "games_with_attendance": 2,
+    "filling_rate": 0.7149,
+    "games_with_attendance": 3,
     "home_games": 3,
-    "highest": 4397,
+    "highest": 4425,
     "lowest": 4046
    },
    {
@@ -722,6 +711,17 @@
     "lowest": 3535
    },
    {
+    "nation": "Czech Republic",
+    "club": "BK Pardubice",
+    "average_attendance": 3278,
+    "weighted_capacity": 10300,
+    "filling_rate": 0.3182,
+    "games_with_attendance": 2,
+    "home_games": 2,
+    "highest": 4380,
+    "lowest": 2175
+   },
+   {
     "nation": "Spain",
     "club": "Club Joventut Badalona",
     "average_attendance": 3160,
@@ -735,12 +735,12 @@
    {
     "nation": "Hungary",
     "club": "Falco Szombathely",
-    "average_attendance": 3030,
-    "weighted_capacity": 3070,
-    "filling_rate": 0.987,
-    "games_with_attendance": 2,
+    "average_attendance": 3047,
+    "weighted_capacity": 3073,
+    "filling_rate": 0.9913,
+    "games_with_attendance": 3,
     "home_games": 3,
-    "highest": 3050,
+    "highest": 3080,
     "lowest": 3010
    },
    {
@@ -843,17 +843,6 @@
     "lowest": 1300
    },
    {
-    "nation": "Portugal",
-    "club": "FC Porto",
-    "average_attendance": 1727,
-    "weighted_capacity": 3875,
-    "filling_rate": 0.4457,
-    "games_with_attendance": 1,
-    "home_games": 2,
-    "highest": 1727,
-    "lowest": 1727
-   },
-   {
     "nation": "Serbia",
     "club": "KK Spartak Subotica",
     "average_attendance": 1724,
@@ -863,6 +852,17 @@
     "home_games": 3,
     "highest": 1890,
     "lowest": 1594
+   },
+   {
+    "nation": "Portugal",
+    "club": "FC Porto",
+    "average_attendance": 1376,
+    "weighted_capacity": 3875,
+    "filling_rate": 0.355,
+    "games_with_attendance": 2,
+    "home_games": 2,
+    "highest": 1727,
+    "lowest": 1024
    },
    {
     "nation": "Czech Republic",
