@@ -4,11 +4,11 @@
   "name": "EuroLeague",
   "ok": true,
   "error": "",
-  "run_at": "2026-12-16T21:25:40+00:00",
-  "games": 169,
-  "games_with_attendance": 166,
-  "last_ok": "2026-12-16T21:25:40+00:00",
-  "last_new_attendance": "2026-12-16T21:25:40+00:00",
+  "run_at": "2026-12-17T06:41:33+00:00",
+  "games": 170,
+  "games_with_attendance": 167,
+  "last_ok": "2026-12-17T06:41:33+00:00",
+  "last_new_attendance": "2026-12-17T06:41:33+00:00",
   "notes": []
  },
  "eurocup": {
@@ -16,11 +16,11 @@
   "name": "EuroCup",
   "ok": true,
   "error": "",
-  "run_at": "2026-12-16T21:25:40+00:00",
-  "games": 158,
-  "games_with_attendance": 150,
-  "last_ok": "2026-12-16T21:25:40+00:00",
-  "last_new_attendance": "2026-12-16T21:25:40+00:00",
+  "run_at": "2026-12-17T06:41:33+00:00",
+  "games": 160,
+  "games_with_attendance": 152,
+  "last_ok": "2026-12-17T06:41:33+00:00",
+  "last_new_attendance": "2026-12-17T06:41:33+00:00",
   "notes": []
  },
  "bcl": {
@@ -28,10 +28,10 @@
   "name": "BCL",
   "ok": true,
   "error": "",
-  "run_at": "2026-12-16T21:25:40+00:00",
+  "run_at": "2026-12-17T06:41:33+00:00",
   "games": 80,
   "games_with_attendance": 71,
-  "last_ok": "2026-12-16T21:25:40+00:00",
+  "last_ok": "2026-12-17T06:41:33+00:00",
   "last_new_attendance": "2026-12-16T08:50:48+00:00",
   "notes": []
  },
@@ -40,11 +40,11 @@
   "name": "FIBA Europe Cup",
   "ok": true,
   "error": "",
-  "run_at": "2026-12-16T21:25:40+00:00",
-  "games": 213,
-  "games_with_attendance": 204,
-  "last_ok": "2026-12-16T21:25:40+00:00",
-  "last_new_attendance": "2026-12-16T21:25:40+00:00",
+  "run_at": "2026-12-17T06:41:33+00:00",
+  "games": 215,
+  "games_with_attendance": 206,
+  "last_ok": "2026-12-17T06:41:33+00:00",
+  "last_new_attendance": "2026-12-17T06:41:33+00:00",
   "notes": []
  }
 }

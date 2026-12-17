@@ -135,6 +135,17 @@
     "lowest": 5129
    },
    {
+    "nation": "Spain",
+    "club": "Saski Baskonia",
+    "average_attendance": 6132,
+    "weighted_capacity": 15504,
+    "filling_rate": 0.3955,
+    "games_with_attendance": 9,
+    "home_games": 9,
+    "highest": 8136,
+    "lowest": 2186
+   },
+   {
     "nation": "Turkey",
     "club": "Besiktas J.K.",
     "average_attendance": 5991,
@@ -144,17 +155,6 @@
     "home_games": 9,
     "highest": 8500,
     "lowest": 3323
-   },
-   {
-    "nation": "Spain",
-    "club": "Saski Baskonia",
-    "average_attendance": 5892,
-    "weighted_capacity": 15504,
-    "filling_rate": 0.3801,
-    "games_with_attendance": 8,
-    "home_games": 8,
-    "highest": 8136,
-    "lowest": 2186
    },
    {
     "nation": "Italy",
@@ -346,6 +346,17 @@
     "lowest": 2730
    },
    {
+    "nation": "Germany",
+    "club": "Niners Chemnitz",
+    "average_attendance": 3044,
+    "weighted_capacity": 5000,
+    "filling_rate": 0.6088,
+    "games_with_attendance": 6,
+    "home_games": 6,
+    "highest": 3817,
+    "lowest": 2482
+   },
+   {
     "nation": "Spain",
     "club": "CB Canarias Tenerife",
     "average_attendance": 3037,
@@ -355,17 +366,6 @@
     "home_games": 5,
     "highest": 3374,
     "lowest": 2769
-   },
-   {
-    "nation": "Germany",
-    "club": "Niners Chemnitz",
-    "average_attendance": 3017,
-    "weighted_capacity": 5000,
-    "filling_rate": 0.6035,
-    "games_with_attendance": 5,
-    "home_games": 5,
-    "highest": 3817,
-    "lowest": 2482
    },
    {
     "nation": "Italy",
@@ -500,17 +500,6 @@
     "lowest": 1700
    },
    {
-    "nation": "Italy",
-    "club": "Maxima Roma",
-    "average_attendance": 1672,
-    "weighted_capacity": 7350,
-    "filling_rate": 0.2274,
-    "games_with_attendance": 4,
-    "home_games": 4,
-    "highest": 2178,
-    "lowest": 1208
-   },
-   {
     "nation": "Lithuania",
     "club": "Neptūnas Klaipėda",
     "average_attendance": 1645,
@@ -531,6 +520,17 @@
     "home_games": 4,
     "highest": 2168,
     "lowest": 1102
+   },
+   {
+    "nation": "Italy",
+    "club": "Maxima Roma",
+    "average_attendance": 1548,
+    "weighted_capacity": 6580,
+    "filling_rate": 0.2352,
+    "games_with_attendance": 5,
+    "home_games": 5,
+    "highest": 2178,
+    "lowest": 1052
    },
    {
     "nation": "Lithuania",
@@ -1142,6 +1142,17 @@
     "lowest": 731
    },
    {
+    "nation": "Switzerland",
+    "club": "Fribourg Olympic Basket",
+    "average_attendance": 1006,
+    "weighted_capacity": 2789,
+    "filling_rate": 0.3608,
+    "games_with_attendance": 5,
+    "home_games": 5,
+    "highest": 1284,
+    "lowest": 900
+   },
+   {
     "nation": "Latvia",
     "club": "Valmiera Glass/ViA",
     "average_attendance": 947,
@@ -1151,17 +1162,6 @@
     "home_games": 5,
     "highest": 1004,
     "lowest": 863
-   },
-   {
-    "nation": "Switzerland",
-    "club": "Fribourg Olympic Basket",
-    "average_attendance": 937,
-    "weighted_capacity": 2789,
-    "filling_rate": 0.336,
-    "games_with_attendance": 4,
-    "home_games": 4,
-    "highest": 998,
-    "lowest": 900
    },
    {
     "nation": "Greece",
@@ -1340,6 +1340,17 @@
     "lowest": 235
    },
    {
+    "nation": "Portugal",
+    "club": "SL Benfica",
+    "average_attendance": 415,
+    "weighted_capacity": 2456,
+    "filling_rate": 0.169,
+    "games_with_attendance": 4,
+    "home_games": 5,
+    "highest": 522,
+    "lowest": 366
+   },
+   {
     "nation": "Azerbaijan",
     "club": "Gence BC",
     "average_attendance": 410,
@@ -1371,17 +1382,6 @@
     "home_games": 4,
     "highest": 560,
     "lowest": 300
-   },
-   {
-    "nation": "Portugal",
-    "club": "SL Benfica",
-    "average_attendance": 379,
-    "weighted_capacity": 2456,
-    "filling_rate": 0.1545,
-    "games_with_attendance": 3,
-    "home_games": 4,
-    "highest": 386,
-    "lowest": 366
    },
    {
     "nation": "Portugal",

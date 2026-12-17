@@ -12,8 +12,8 @@
 ,France,Paris Basketball,7093,8885,80%,9,11774,3746
 ,Italy,Olimpia Milano,6596,12700,52%,9,7203,5891
 ,Greece,Olympiacos B.C.,6376,9025,71%,8,8238,5129
+,Spain,Saski Baskonia,6132,15504,40%,9,8136,2186
 ,Turkey,Besiktas J.K.,5991,10000,60%,9,8500,3323
-,Spain,Saski Baskonia,5892,15504,38%,8,8136,2186
 ,Italy,Virtus Bologna,5868,6802,86%,8,7746,5167
 ,United Arab Emirates,Dubai Basketball,5656,15000,38%,8,7313,2700
 ,Turkey,Anadolu Efes S.K.,5431,10000,54%,9,9923,3603
@@ -36,8 +36,8 @@
 ,Germany,Rostock Seawolves,3416,5000,68%,5,4620,2753
 ,France,JL Bourg Basket,3383,3548,95%,5,3500,3200
 ,Spain,Basquet Manresa,3382,5000,68%,5,4212,2730
+,Germany,Niners Chemnitz,3044,5000,61%,6,3817,2482
 ,Spain,CB Canarias Tenerife,3037,5100,60%,5,3374,2769
-,Germany,Niners Chemnitz,3017,5000,60%,5,3817,2482
 ,Italy,Napoli Basket,2874,3980,72%,3,3300,2323
 ,Slovenia,KK Cedevita Olimpija,2713,12480,22%,5,4309,1512
 ,Lithuania,BC Šiauliai,2527,5500,46%,5,3382,2041
@@ -50,9 +50,9 @@
 ,Italy,Derthona Basket,1926,5000,39%,6,2677,1521
 ,Germany,Frankfurt Skyliners,1768,5002,35%,6,3200,1145
 ,Bosnia and Herzegovina,KK Bosna Royal,1700,12000,14%,1,1700,1700
-,Italy,Maxima Roma,1672,7350,23%,4,2178,1208
 ,Lithuania,Neptūnas Klaipėda,1645,6200,27%,5,1757,1530
 ,Turkey,Tofas Bursa,1636,7500,22%,4,2168,1102
+,Italy,Maxima Roma,1548,6580,24%,5,2178,1052
 ,Lithuania,Lietkabelis Panevėžys,1339,5600,24%,5,1487,1212
 ,Italy,BC Roma SPQR,836,3500,24%,5,1000,700
 ,Bulgaria,BC Balkan Botevgrad,542,3500,15%,6,800,250
@@ -118,8 +118,8 @@
 ,Slovakia,BK Patrioti Levice,1087,2250,48%,4,1212,886
 ,Poland,Dziki Warszawa,1054,1298,81%,5,1204,857
 ,Estonia,Tartu Ulikool,1007,2600,39%,4,1113,731
+,Switzerland,Fribourg Olympic Basket,1006,2789,36%,5,1284,900
 ,Latvia,Valmiera Glass/ViA,947,1500,63%,5,1004,863
-,Switzerland,Fribourg Olympic Basket,937,2789,34%,4,998,900
 ,Greece,Iraklis B.C.,926,2580,36%,5,1500,578
 ,Switzerland,Lions de Geneve,884,3260,27%,5,1100,720
 ,North Macedonia,KK MZT Skopje Aerodrom,875,5850,15%,4,2000,500
@@ -136,10 +136,10 @@
 ,Bulgaria,BC Rilski Sportist,462,2825,16%,4,500,400
 ,Greece,Promitheas Patras B.C.,456,4200,11%,4,798,284
 ,Romania,SCM Universitatea Craiova,433,4215,10%,5,800,235
+,Portugal,SL Benfica,415,2456,17%,4,522,366
 ,Azerbaijan,Gence BC,410,3050,13%,4,542,300
 ,Cyprus,AEK Larnaca B.C.,400,2000,20%,4,600,300
 ,Azerbaijan,Neftchi SC,395,4062,10%,4,560,300
-,Portugal,SL Benfica,379,2456,15%,3,386,366
 ,Portugal,Sporting CP,304,3001,10%,4,390,228
 ,Slovakia,Nitra Blue Wings,286,2000,14%,5,550,138
 ,Austria,BC Vienna,239,1530,16%,4,350,152
