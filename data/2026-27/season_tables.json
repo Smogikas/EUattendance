@@ -71,35 +71,35 @@
    {
     "nation": "Spain",
     "club": "Real Madrid Baloncesto",
-    "average_attendance": 8937,
+    "average_attendance": 8882,
     "weighted_capacity": 13109,
-    "filling_rate": 0.6818,
-    "games_with_attendance": 8,
-    "home_games": 8,
+    "filling_rate": 0.6776,
+    "games_with_attendance": 9,
+    "home_games": 9,
     "highest": 11587,
     "lowest": 6723
    },
    {
     "nation": "Turkey",
     "club": "Fenerbahce Istanbul",
-    "average_attendance": 7958,
-    "weighted_capacity": 12823,
-    "filling_rate": 0.6206,
-    "games_with_attendance": 10,
-    "home_games": 10,
+    "average_attendance": 7507,
+    "weighted_capacity": 12269,
+    "filling_rate": 0.6118,
+    "games_with_attendance": 11,
+    "home_games": 11,
     "highest": 11521,
-    "lowest": 3259
+    "lowest": 2991
    },
    {
     "nation": "France",
     "club": "ASVEL Basket",
-    "average_attendance": 7558,
-    "weighted_capacity": 11652,
-    "filling_rate": 0.6486,
-    "games_with_attendance": 8,
-    "home_games": 8,
+    "average_attendance": 7281,
+    "weighted_capacity": 10975,
+    "filling_rate": 0.6634,
+    "games_with_attendance": 9,
+    "home_games": 9,
     "highest": 8712,
-    "lowest": 5282
+    "lowest": 5064
    },
    {
     "nation": "France",
@@ -203,11 +203,11 @@
    {
     "nation": "Israel",
     "club": "Hapoel Tel Aviv",
-    "average_attendance": 969,
-    "weighted_capacity": 9415,
-    "filling_rate": 0.1029,
-    "games_with_attendance": 6,
-    "home_games": 8,
+    "average_attendance": 1019,
+    "weighted_capacity": 9838,
+    "filling_rate": 0.1036,
+    "games_with_attendance": 7,
+    "home_games": 9,
     "highest": 3428,
     "lowest": 218
    },
