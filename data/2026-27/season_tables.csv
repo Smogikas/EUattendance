@@ -2,22 +2,22 @@
 ,Nation,Club,Average attendance,Available arena capacity,Filling rate,Games,Highest attendance,Lowest attendance
 ,Greece,Panathinaikos B.C.,17243,19009,91%,10,19073,14633
 ,Serbia,KK Partizan,15192,19375,78%,8,20073,7032
+,Serbia,KK Crvena zvezda,14902,21000,71%,8,16810,11765
 ,Lithuania,Žalgiris Kaunas,14880,15415,97%,8,15267,14585
-,Serbia,KK Crvena zvezda,14629,21000,70%,7,16420,11765
 ,Spain,Valencia Basket,12400,15600,79%,10,14310,10361
-,Germany,Bayern Munich,9480,11500,82%,7,11500,7832
+,Germany,Bayern Munich,9732,11500,85%,8,11500,7832
 ,Spain,Real Madrid Baloncesto,8882,13109,68%,9,11587,6723
 ,Turkey,Fenerbahce Istanbul,7507,12269,61%,11,11521,2991
 ,France,ASVEL Basket,7281,10975,66%,9,8712,5064
 ,France,Paris Basketball,7093,8885,80%,9,11774,3746
 ,Italy,Olimpia Milano,6596,12700,52%,9,7203,5891
-,Greece,Olympiacos B.C.,6376,9025,71%,8,8238,5129
-,Spain,Saski Baskonia,6132,15504,40%,9,8136,2186
+,Greece,Olympiacos B.C.,6501,9025,72%,9,8238,5129
+,Spain,Saski Baskonia,6308,15504,41%,10,8136,2186
 ,Turkey,Besiktas J.K.,5991,10000,60%,9,8500,3323
 ,Italy,Virtus Bologna,5868,6802,86%,8,7746,5167
 ,United Arab Emirates,Dubai Basketball,5656,15000,38%,8,7313,2700
-,Turkey,Anadolu Efes S.K.,5431,10000,54%,9,9923,3603
-,Spain,FC Barcelona Basquet,5144,7786,66%,8,6004,3637
+,Turkey,Anadolu Efes S.K.,5398,10000,54%,10,9923,3603
+,Spain,FC Barcelona Basquet,5135,7786,66%,9,6004,3637
 ,Israel,Hapoel Tel Aviv,1019,9838,10%,7,3428,218
 ,Israel,Maccabi Tel Aviv,805,8000,10%,8,2313,88
 ,,END

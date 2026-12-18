@@ -25,6 +25,17 @@
     "lowest": 7032
    },
    {
+    "nation": "Serbia",
+    "club": "KK Crvena zvezda",
+    "average_attendance": 14902,
+    "weighted_capacity": 21000,
+    "filling_rate": 0.7096,
+    "games_with_attendance": 8,
+    "home_games": 8,
+    "highest": 16810,
+    "lowest": 11765
+   },
+   {
     "nation": "Lithuania",
     "club": "Žalgiris Kaunas",
     "average_attendance": 14880,
@@ -34,17 +45,6 @@
     "home_games": 8,
     "highest": 15267,
     "lowest": 14585
-   },
-   {
-    "nation": "Serbia",
-    "club": "KK Crvena zvezda",
-    "average_attendance": 14629,
-    "weighted_capacity": 21000,
-    "filling_rate": 0.6966,
-    "games_with_attendance": 7,
-    "home_games": 7,
-    "highest": 16420,
-    "lowest": 11765
    },
    {
     "nation": "Spain",
@@ -60,11 +60,11 @@
    {
     "nation": "Germany",
     "club": "Bayern Munich",
-    "average_attendance": 9480,
+    "average_attendance": 9732,
     "weighted_capacity": 11500,
-    "filling_rate": 0.8243,
-    "games_with_attendance": 7,
-    "home_games": 7,
+    "filling_rate": 0.8463,
+    "games_with_attendance": 8,
+    "home_games": 8,
     "highest": 11500,
     "lowest": 7832
    },
@@ -126,22 +126,22 @@
    {
     "nation": "Greece",
     "club": "Olympiacos B.C.",
-    "average_attendance": 6376,
+    "average_attendance": 6501,
     "weighted_capacity": 9025,
-    "filling_rate": 0.7064,
-    "games_with_attendance": 8,
-    "home_games": 8,
+    "filling_rate": 0.7203,
+    "games_with_attendance": 9,
+    "home_games": 9,
     "highest": 8238,
     "lowest": 5129
    },
    {
     "nation": "Spain",
     "club": "Saski Baskonia",
-    "average_attendance": 6132,
+    "average_attendance": 6308,
     "weighted_capacity": 15504,
-    "filling_rate": 0.3955,
-    "games_with_attendance": 9,
-    "home_games": 9,
+    "filling_rate": 0.4069,
+    "games_with_attendance": 10,
+    "home_games": 10,
     "highest": 8136,
     "lowest": 2186
    },
@@ -181,22 +181,22 @@
    {
     "nation": "Turkey",
     "club": "Anadolu Efes S.K.",
-    "average_attendance": 5431,
+    "average_attendance": 5398,
     "weighted_capacity": 10000,
-    "filling_rate": 0.5431,
-    "games_with_attendance": 9,
-    "home_games": 9,
+    "filling_rate": 0.5398,
+    "games_with_attendance": 10,
+    "home_games": 10,
     "highest": 9923,
     "lowest": 3603
    },
    {
     "nation": "Spain",
     "club": "FC Barcelona Basquet",
-    "average_attendance": 5144,
+    "average_attendance": 5135,
     "weighted_capacity": 7786,
-    "filling_rate": 0.6606,
-    "games_with_attendance": 8,
-    "home_games": 8,
+    "filling_rate": 0.6595,
+    "games_with_attendance": 9,
+    "home_games": 9,
     "highest": 6004,
     "lowest": 3637
    },
