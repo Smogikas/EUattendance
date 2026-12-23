@@ -725,6 +725,12 @@
 "arena": "Ülker Spor ve Etkinlik Salonu",
 "match": "exact"
 },
+"Unibet Arena": {
+"capacity": 7200,
+"src": "arenas",
+"arena": "Unibet Arena",
+"match": "exact"
+},
 "Unipol Forum": {
 "capacity": 12700,
 "src": "arenas",
