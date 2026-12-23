@@ -581,12 +581,12 @@
    {
     "nation": "Germany",
     "club": "Alba Berlin",
-    "average_attendance": 8546,
+    "average_attendance": 8676,
     "weighted_capacity": 13488,
-    "filling_rate": 0.6336,
-    "games_with_attendance": 2,
+    "filling_rate": 0.6433,
+    "games_with_attendance": 3,
     "home_games": 3,
-    "highest": 8721,
+    "highest": 8937,
     "lowest": 8371
    },
    {
@@ -691,13 +691,13 @@
    {
     "nation": "Germany",
     "club": "Bamberg Baskets",
-    "average_attendance": 3908,
+    "average_attendance": 3782,
     "weighted_capacity": 5700,
-    "filling_rate": 0.6857,
-    "games_with_attendance": 2,
+    "filling_rate": 0.6636,
+    "games_with_attendance": 3,
     "home_games": 3,
     "highest": 3980,
-    "lowest": 3837
+    "lowest": 3530
    },
    {
     "nation": "France",
