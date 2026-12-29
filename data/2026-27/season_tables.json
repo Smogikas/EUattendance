@@ -80,6 +80,17 @@
     "lowest": 6723
    },
    {
+    "nation": "Turkey",
+    "club": "Fenerbahce Istanbul",
+    "average_attendance": 7929,
+    "weighted_capacity": 12372,
+    "filling_rate": 0.6409,
+    "games_with_attendance": 12,
+    "home_games": 12,
+    "highest": 12572,
+    "lowest": 2991
+   },
+   {
     "nation": "France",
     "club": "ASVEL Basket",
     "average_attendance": 7681,
@@ -89,17 +100,6 @@
     "home_games": 10,
     "highest": 11284,
     "lowest": 5064
-   },
-   {
-    "nation": "Turkey",
-    "club": "Fenerbahce Istanbul",
-    "average_attendance": 7507,
-    "weighted_capacity": 12269,
-    "filling_rate": 0.6118,
-    "games_with_attendance": 11,
-    "home_games": 11,
-    "highest": 11521,
-    "lowest": 2991
    },
    {
     "nation": "France",
@@ -227,11 +227,11 @@
    {
     "nation": "Turkey",
     "club": "Turk Telekom B.K.",
-    "average_attendance": 6770,
+    "average_attendance": 6829,
     "weighted_capacity": 10400,
-    "filling_rate": 0.651,
-    "games_with_attendance": 5,
-    "home_games": 5,
+    "filling_rate": 0.6566,
+    "games_with_attendance": 6,
+    "home_games": 6,
     "highest": 7647,
     "lowest": 6313
    },
@@ -445,6 +445,17 @@
     "lowest": 1618
    },
    {
+    "nation": "Montenegro",
+    "club": "KK Buducnost",
+    "average_attendance": 2169,
+    "weighted_capacity": 6000,
+    "filling_rate": 0.3616,
+    "games_with_attendance": 6,
+    "home_games": 6,
+    "highest": 3200,
+    "lowest": 1230
+   },
+   {
     "nation": "Turkey",
     "club": "Bahcesehir Koleji",
     "average_attendance": 2005,
@@ -454,17 +465,6 @@
     "home_games": 6,
     "highest": 3127,
     "lowest": 1003
-   },
-   {
-    "nation": "Montenegro",
-    "club": "KK Buducnost",
-    "average_attendance": 2001,
-    "weighted_capacity": 6000,
-    "filling_rate": 0.3335,
-    "games_with_attendance": 5,
-    "home_games": 5,
-    "highest": 3200,
-    "lowest": 1230
    },
    {
     "nation": "Italy",
