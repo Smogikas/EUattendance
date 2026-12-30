@@ -16,12 +16,12 @@
    {
     "nation": "Serbia",
     "club": "KK Partizan",
-    "average_attendance": 15192,
-    "weighted_capacity": 19375,
-    "filling_rate": 0.7841,
-    "games_with_attendance": 8,
-    "home_games": 8,
-    "highest": 20073,
+    "average_attendance": 15748,
+    "weighted_capacity": 19556,
+    "filling_rate": 0.8053,
+    "games_with_attendance": 9,
+    "home_games": 9,
+    "highest": 20200,
     "lowest": 7032
    },
    {
@@ -71,11 +71,11 @@
    {
     "nation": "Spain",
     "club": "Real Madrid Baloncesto",
-    "average_attendance": 8882,
+    "average_attendance": 9073,
     "weighted_capacity": 13109,
-    "filling_rate": 0.6776,
-    "games_with_attendance": 9,
-    "home_games": 9,
+    "filling_rate": 0.6921,
+    "games_with_attendance": 10,
+    "home_games": 10,
     "highest": 11587,
     "lowest": 6723
    },
@@ -124,6 +124,17 @@
     "lowest": 5891
    },
    {
+    "nation": "Spain",
+    "club": "Saski Baskonia",
+    "average_attendance": 6921,
+    "weighted_capacity": 15504,
+    "filling_rate": 0.4464,
+    "games_with_attendance": 11,
+    "home_games": 11,
+    "highest": 13052,
+    "lowest": 2186
+   },
+   {
     "nation": "Greece",
     "club": "Olympiacos B.C.",
     "average_attendance": 6501,
@@ -133,17 +144,6 @@
     "home_games": 9,
     "highest": 8238,
     "lowest": 5129
-   },
-   {
-    "nation": "Spain",
-    "club": "Saski Baskonia",
-    "average_attendance": 6308,
-    "weighted_capacity": 15504,
-    "filling_rate": 0.4069,
-    "games_with_attendance": 10,
-    "home_games": 10,
-    "highest": 8136,
-    "lowest": 2186
    },
    {
     "nation": "Italy",
@@ -203,11 +203,11 @@
    {
     "nation": "Israel",
     "club": "Hapoel Tel Aviv",
-    "average_attendance": 1379,
-    "weighted_capacity": 10155,
-    "filling_rate": 0.1358,
-    "games_with_attendance": 8,
-    "home_games": 10,
+    "average_attendance": 1328,
+    "weighted_capacity": 10401,
+    "filling_rate": 0.1277,
+    "games_with_attendance": 9,
+    "home_games": 11,
     "highest": 3900,
     "lowest": 218
    },
@@ -260,11 +260,11 @@
    {
     "nation": "Greece",
     "club": "PAOK BC",
-    "average_attendance": 5858,
+    "average_attendance": 5903,
     "weighted_capacity": 8142,
-    "filling_rate": 0.7194,
-    "games_with_attendance": 4,
-    "home_games": 5,
+    "filling_rate": 0.7251,
+    "games_with_attendance": 5,
+    "home_games": 6,
     "highest": 7252,
     "lowest": 4450
    },
@@ -313,13 +313,24 @@
     "lowest": 2160
    },
    {
+    "nation": "Spain",
+    "club": "Basquet Manresa",
+    "average_attendance": 3448,
+    "weighted_capacity": 5000,
+    "filling_rate": 0.6897,
+    "games_with_attendance": 6,
+    "home_games": 6,
+    "highest": 4212,
+    "lowest": 2730
+   },
+   {
     "nation": "Germany",
     "club": "Rostock Seawolves",
     "average_attendance": 3416,
     "weighted_capacity": 5000,
     "filling_rate": 0.6831,
     "games_with_attendance": 5,
-    "home_games": 5,
+    "home_games": 6,
     "highest": 4620,
     "lowest": 2753
    },
@@ -330,20 +341,9 @@
     "weighted_capacity": 3548,
     "filling_rate": 0.9536,
     "games_with_attendance": 5,
-    "home_games": 5,
+    "home_games": 6,
     "highest": 3500,
     "lowest": 3200
-   },
-   {
-    "nation": "Spain",
-    "club": "Basquet Manresa",
-    "average_attendance": 3382,
-    "weighted_capacity": 5000,
-    "filling_rate": 0.6764,
-    "games_with_attendance": 5,
-    "home_games": 5,
-    "highest": 4212,
-    "lowest": 2730
    },
    {
     "nation": "Spain",
@@ -391,6 +391,17 @@
    },
    {
     "nation": "Italy",
+    "club": "Umana Reyer Venezia",
+    "average_attendance": 2596,
+    "weighted_capacity": 3509,
+    "filling_rate": 0.7397,
+    "games_with_attendance": 6,
+    "home_games": 6,
+    "highest": 3401,
+    "lowest": 2143
+   },
+   {
+    "nation": "Italy",
     "club": "Aquila Trento",
     "average_attendance": 2574,
     "weighted_capacity": 4360,
@@ -421,17 +432,6 @@
     "home_games": 6,
     "highest": 4190,
     "lowest": 1309
-   },
-   {
-    "nation": "Italy",
-    "club": "Umana Reyer Venezia",
-    "average_attendance": 2435,
-    "weighted_capacity": 3509,
-    "filling_rate": 0.6938,
-    "games_with_attendance": 5,
-    "home_games": 5,
-    "highest": 2913,
-    "lowest": 2143
    },
    {
     "nation": "Poland",
@@ -524,11 +524,11 @@
    {
     "nation": "Italy",
     "club": "Maxima Roma",
-    "average_attendance": 1548,
-    "weighted_capacity": 6580,
-    "filling_rate": 0.2352,
-    "games_with_attendance": 5,
-    "home_games": 5,
+    "average_attendance": 1626,
+    "weighted_capacity": 6067,
+    "filling_rate": 0.268,
+    "games_with_attendance": 6,
+    "home_games": 6,
     "highest": 2178,
     "lowest": 1052
    },
