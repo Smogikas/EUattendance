@@ -181,11 +181,11 @@
    {
     "nation": "Turkey",
     "club": "Anadolu Efes S.K.",
-    "average_attendance": 5398,
+    "average_attendance": 5653,
     "weighted_capacity": 10000,
-    "filling_rate": 0.5398,
-    "games_with_attendance": 10,
-    "home_games": 10,
+    "filling_rate": 0.5653,
+    "games_with_attendance": 11,
+    "home_games": 11,
     "highest": 9923,
     "lowest": 3603
    },
@@ -271,22 +271,22 @@
    {
     "nation": "Romania",
     "club": "U-BT Cluj - Napoca",
-    "average_attendance": 5392,
+    "average_attendance": 5662,
     "weighted_capacity": 10000,
-    "filling_rate": 0.5392,
-    "games_with_attendance": 5,
-    "home_games": 5,
-    "highest": 6147,
+    "filling_rate": 0.5663,
+    "games_with_attendance": 6,
+    "home_games": 6,
+    "highest": 7013,
     "lowest": 3788
    },
    {
     "nation": "Latvia",
     "club": "Rigas Zelli",
-    "average_attendance": 4352,
+    "average_attendance": 4273,
     "weighted_capacity": 11200,
-    "filling_rate": 0.3886,
-    "games_with_attendance": 5,
-    "home_games": 5,
+    "filling_rate": 0.3815,
+    "games_with_attendance": 6,
+    "home_games": 6,
     "highest": 5388,
     "lowest": 3241
    },
@@ -368,6 +368,17 @@
     "lowest": 2482
    },
    {
+    "nation": "Slovenia",
+    "club": "KK Cedevita Olimpija",
+    "average_attendance": 3016,
+    "weighted_capacity": 12480,
+    "filling_rate": 0.2417,
+    "games_with_attendance": 6,
+    "home_games": 6,
+    "highest": 4533,
+    "lowest": 1512
+   },
+   {
     "nation": "Italy",
     "club": "Napoli Basket",
     "average_attendance": 2874,
@@ -377,17 +388,6 @@
     "home_games": 5,
     "highest": 3300,
     "lowest": 2323
-   },
-   {
-    "nation": "Slovenia",
-    "club": "KK Cedevita Olimpija",
-    "average_attendance": 2713,
-    "weighted_capacity": 12480,
-    "filling_rate": 0.2174,
-    "games_with_attendance": 5,
-    "home_games": 5,
-    "highest": 4309,
-    "lowest": 1512
    },
    {
     "nation": "Italy",
@@ -489,17 +489,6 @@
     "lowest": 1145
    },
    {
-    "nation": "Turkey",
-    "club": "Tofas Bursa",
-    "average_attendance": 1732,
-    "weighted_capacity": 7500,
-    "filling_rate": 0.2309,
-    "games_with_attendance": 5,
-    "home_games": 5,
-    "highest": 2168,
-    "lowest": 1102
-   },
-   {
     "nation": "Lithuania",
     "club": "Neptūnas Klaipėda",
     "average_attendance": 1705,
@@ -520,6 +509,17 @@
     "home_games": 5,
     "highest": 1700,
     "lowest": 1700
+   },
+   {
+    "nation": "Turkey",
+    "club": "Tofas Bursa",
+    "average_attendance": 1680,
+    "weighted_capacity": 7500,
+    "filling_rate": 0.2241,
+    "games_with_attendance": 6,
+    "home_games": 6,
+    "highest": 2168,
+    "lowest": 1102
    },
    {
     "nation": "Italy",
