@@ -60,11 +60,11 @@
    {
     "nation": "Germany",
     "club": "Bayern Munich",
-    "average_attendance": 9929,
+    "average_attendance": 10086,
     "weighted_capacity": 11500,
-    "filling_rate": 0.8634,
-    "games_with_attendance": 9,
-    "home_games": 9,
+    "filling_rate": 0.877,
+    "games_with_attendance": 10,
+    "home_games": 10,
     "highest": 11500,
     "lowest": 7832
    },
@@ -80,6 +80,17 @@
     "lowest": 6723
    },
    {
+    "nation": "France",
+    "club": "ASVEL Basket",
+    "average_attendance": 8056,
+    "weighted_capacity": 11256,
+    "filling_rate": 0.7156,
+    "games_with_attendance": 11,
+    "home_games": 11,
+    "highest": 11802,
+    "lowest": 5064
+   },
+   {
     "nation": "Turkey",
     "club": "Fenerbahce Istanbul",
     "average_attendance": 7929,
@@ -92,24 +103,13 @@
    },
    {
     "nation": "France",
-    "club": "ASVEL Basket",
-    "average_attendance": 7681,
-    "weighted_capacity": 11130,
-    "filling_rate": 0.6901,
+    "club": "Paris Basketball",
+    "average_attendance": 7882,
+    "weighted_capacity": 9557,
+    "filling_rate": 0.8248,
     "games_with_attendance": 10,
     "home_games": 10,
-    "highest": 11284,
-    "lowest": 5064
-   },
-   {
-    "nation": "France",
-    "club": "Paris Basketball",
-    "average_attendance": 7093,
-    "weighted_capacity": 8885,
-    "filling_rate": 0.7984,
-    "games_with_attendance": 9,
-    "home_games": 9,
-    "highest": 11774,
+    "highest": 14986,
     "lowest": 3746
    },
    {
@@ -135,6 +135,17 @@
     "lowest": 2186
    },
    {
+    "nation": "Italy",
+    "club": "Virtus Bologna",
+    "average_attendance": 6672,
+    "weighted_capacity": 7542,
+    "filling_rate": 0.8846,
+    "games_with_attendance": 10,
+    "home_games": 11,
+    "highest": 10314,
+    "lowest": 5167
+   },
+   {
     "nation": "Greece",
     "club": "Olympiacos B.C.",
     "average_attendance": 6501,
@@ -144,17 +155,6 @@
     "home_games": 9,
     "highest": 8238,
     "lowest": 5129
-   },
-   {
-    "nation": "Italy",
-    "club": "Virtus Bologna",
-    "average_attendance": 6267,
-    "weighted_capacity": 7213,
-    "filling_rate": 0.8688,
-    "games_with_attendance": 9,
-    "home_games": 10,
-    "highest": 9457,
-    "lowest": 5167
    },
    {
     "nation": "Turkey",
@@ -304,11 +304,11 @@
    {
     "nation": "Germany",
     "club": "Ratiopharm Ulm",
-    "average_attendance": 3871,
+    "average_attendance": 3731,
     "weighted_capacity": 6000,
-    "filling_rate": 0.6451,
-    "games_with_attendance": 5,
-    "home_games": 5,
+    "filling_rate": 0.6218,
+    "games_with_attendance": 6,
+    "home_games": 6,
     "highest": 5200,
     "lowest": 2160
    },
@@ -346,6 +346,17 @@
     "lowest": 3200
    },
    {
+    "nation": "Italy",
+    "club": "Napoli Basket",
+    "average_attendance": 3128,
+    "weighted_capacity": 3980,
+    "filling_rate": 0.786,
+    "games_with_attendance": 4,
+    "home_games": 6,
+    "highest": 3890,
+    "lowest": 2323
+   },
+   {
     "nation": "Spain",
     "club": "CB Canarias Tenerife",
     "average_attendance": 3074,
@@ -377,17 +388,6 @@
     "home_games": 6,
     "highest": 4533,
     "lowest": 1512
-   },
-   {
-    "nation": "Italy",
-    "club": "Napoli Basket",
-    "average_attendance": 2874,
-    "weighted_capacity": 3980,
-    "filling_rate": 0.7222,
-    "games_with_attendance": 3,
-    "home_games": 5,
-    "highest": 3300,
-    "lowest": 2323
    },
    {
     "nation": "Italy",
@@ -432,6 +432,17 @@
     "home_games": 6,
     "highest": 4190,
     "lowest": 1309
+   },
+   {
+    "nation": "Bosnia and Herzegovina",
+    "club": "KK Bosna Royal",
+    "average_attendance": 2350,
+    "weighted_capacity": 12000,
+    "filling_rate": 0.1958,
+    "games_with_attendance": 2,
+    "home_games": 6,
+    "highest": 3000,
+    "lowest": 1700
    },
    {
     "nation": "Poland",
@@ -500,17 +511,6 @@
     "lowest": 1530
    },
    {
-    "nation": "Bosnia and Herzegovina",
-    "club": "KK Bosna Royal",
-    "average_attendance": 1700,
-    "weighted_capacity": 12000,
-    "filling_rate": 0.1417,
-    "games_with_attendance": 1,
-    "home_games": 5,
-    "highest": 1700,
-    "lowest": 1700
-   },
-   {
     "nation": "Turkey",
     "club": "Tofas Bursa",
     "average_attendance": 1680,
@@ -568,13 +568,13 @@
    {
     "nation": "Israel",
     "club": "Hapoel Jerusalem",
-    "average_attendance": 116,
+    "average_attendance": 105,
     "weighted_capacity": 5000,
-    "filling_rate": 0.0232,
-    "games_with_attendance": 5,
-    "home_games": 5,
+    "filling_rate": 0.0209,
+    "games_with_attendance": 6,
+    "home_games": 6,
     "highest": 227,
-    "lowest": 60
+    "lowest": 48
    }
   ],
   "bcl": [
