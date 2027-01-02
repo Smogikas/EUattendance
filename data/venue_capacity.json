@@ -330,7 +330,7 @@
 "match": "exact"
 },
 "Kupittaa Hall": {
-"capacity": 2770,
+"capacity": 2900,
 "src": "arenas",
 "arena": "Kupittaa Hall",
 "match": "exact"
@@ -372,7 +372,7 @@
 "match": "exact"
 },
 "Minatori": {
-"capacity": 2300,
+"capacity": 3000,
 "src": "arenas",
 "arena": "Minatori Sports Hall",
 "match": "exact"
@@ -576,7 +576,7 @@
 "match": "exact"
 },
 "SWT-Arena": {
-"capacity": 5495,
+"capacity": 5650,
 "src": "arenas",
 "arena": "SWT-Arena",
 "match": "exact"
